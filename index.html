@@ -1,0 +1,3231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Tập Kinh Tế Chính Trị Mác - Lênin (Câu 160 – Câu 300)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+          },
+          colors: {
+            paper: '#FAF8F5',
+            surface: '#FFFFFF',
+            ink: '#1E293B',
+            accent: '#0F766E',
+            accentLight: '#CCFBF1',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    html.dark {
+      color-scheme: dark;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .question-text {
+      font-family: 'Newsreader', Georgia, serif;
+    }
+    /* Custom scrollbar for navigator & lists */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(100, 116, 139, 0.3);
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: rgba(100, 116, 139, 0.5);
+    }
+  </style>
+</head>
+<body class="bg-[#FAF8F5] text-slate-800 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-200 min-h-screen flex flex-col selection:bg-teal-600/20 selection:text-teal-900 dark:selection:bg-teal-400/20 dark:selection:text-teal-200">
+  <!-- Top Header -->
+  <header class="sticky top-0 z-30 backdrop-blur-md bg-[#FAF8F5]/90 dark:bg-slate-950/90 border-b border-slate-200/80 dark:border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+      <div class="flex items-center gap-2.5 sm:gap-3 min-w-0">
+        <button
+          id="brandHomeBtn"
+          type="button"
+          class="flex items-center gap-2.5 text-left group focus:outline-none"
+          title="Về màn hình thiết lập"
+        >
+          <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-xl bg-teal-700 dark:bg-teal-600 text-white flex items-center justify-center shadow-sm group-hover:bg-teal-800 dark:group-hover:bg-teal-500 transition-colors shrink-0">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <h1 class="text-sm sm:text-base font-bold tracking-tight text-slate-900 dark:text-white truncate">
+              KTCT Mác – Lênin <span class="hidden sm:inline font-medium text-teal-700 dark:text-teal-400">• Câu 160 – 300</span>
+            </h1>
+            <p class="text-[11px] sm:text-xs text-slate-500 dark:text-slate-400 truncate">
+              Ôn tập trắc nghiệm cuối kỳ (141 câu)
+            </p>
+          </div>
+        </button>
+      </div>
+
+      <!-- Header Right Controls -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5">
+        <!-- Live Timer Pill (visible during active session) -->
+        <div
+          id="headerTimerBox"
+          class="hidden items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs text-xs sm:text-sm font-semibold tabular-nums"
+        >
+          <svg id="timerIcon" class="w-4 h-4 text-teal-700 dark:text-teal-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+          </svg>
+          <span id="timerDisplay" class="text-slate-800 dark:text-slate-100">00:00</span>
+          <button
+            id="quickToggleTimerBtn"
+            type="button"
+            class="ml-1 px-1.5 py-0.5 rounded-lg text-[11px] font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors"
+            title="Bật/tắt tính giờ nhanh"
+          >
+            Tắt giờ
+          </button>
+        </div>
+
+        <!-- Font size cycle button -->
+        <button
+          id="fontSizeBtn"
+          type="button"
+          class="p-2 sm:px-2.5 sm:py-1.5 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center gap-1 transition-colors"
+          title="Đổi cỡ chữ câu hỏi"
+        >
+          <span class="text-xs">A</span><span class="text-sm">+</span>
+        </button>
+
+        <!-- Theme toggle button -->
+        <button
+          id="themeToggleBtn"
+          type="button"
+          class="p-2 rounded-xl bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 transition-colors"
+          title="Chuyển chế độ sáng / tối"
+          aria-label="Chuyển chế độ sáng / tối"
+        >
+          <svg id="sunIcon" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+          </svg>
+          <svg id="moonIcon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Toast / Inline Notification Banner (no alert/confirm used anywhere) -->
+  <div id="toastContainer" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full px-4 sm:px-0 pointer-events-none"></div>
+
+  <!-- Main Content -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 lg:px-8 py-5 sm:py-8">
+    <!-- SETUP SCREEN -->
+    <section id="setupScreen" class="space-y-6">
+      <!-- Hero Summary Card -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-7 shadow-xs">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+          <div class="space-y-2 max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-300 text-xs font-semibold border border-teal-200/70 dark:border-teal-800/60">
+              <span>Ngân hàng đề: Câu 160 – Câu 300</span>
+              <span>•</span>
+              <span>141 câu hỏi nguyên văn</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Bảng thiết lập phiên ôn tập cuối kỳ
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
+              Tùy chỉnh số lượng câu hỏi, chế độ tính giờ, thứ tự câu hỏi/đáp án và chế độ tự kiểm tra, đánh dấu đã thuộc hoặc ghi chú cá nhân. Dữ liệu tự kiểm tra &amp; ghi chú được lưu cục bộ trên trình duyệt của bạn.
+            </p>
+          </div>
+
+          <!-- Saved progress summary & quick actions -->
+          <div class="flex flex-wrap sm:flex-nowrap lg:flex-col gap-2.5 shrink-0">
+            <div class="flex-1 sm:flex-initial rounded-xl bg-[#FAF8F5] dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/80 px-4 py-3">
+              <div class="text-xs text-slate-500 dark:text-slate-400">Đã đánh dấu thuộc / Ghi chú</div>
+              <div id="savedStatsText" class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mt-0.5 tabular-nums">
+                0 / 141 câu
+              </div>
+            </div>
+            <button
+              id="resetSavedDataBtn"
+              type="button"
+              class="px-3.5 py-2 rounded-xl text-xs font-semibold text-rose-700 dark:text-rose-300 bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-950/80 border border-rose-200/80 dark:border-rose-900/60 transition-colors"
+            >
+              Xóa dữ liệu ghi nhớ
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Configuration Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-6">
+        <!-- Left 7 cols: Question Count & Timer Mode -->
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+          <!-- 1. Question Count Mode -->
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+            <div class="flex items-center justify-between mb-4">
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                  1. Chọn chế độ số lượng câu hỏi
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400">
+                  Chọn bộ đề ngẫu nhiên để luyện tập nhanh hoặc ôn toàn bộ 141 câu
+                </p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3" id="countModeGroup">
+              <button
+                type="button"
+                data-count="20"
+                class="count-mode-btn text-left p-4 rounded-xl border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 transition-all cursor-pointer"
+              >
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-slate-900 dark:text-white">Ngẫu nhiên 20 câu</span>
+                  <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-teal-700 text-white">~24 phút</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                  Phù hợp ôn nhanh từng chặng trong ngày
+                </p>
+              </button>
+
+              <button
+                type="button"
+                data-count="30"
+                class="count-mode-btn text-left p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 transition-all cursor-pointer"
+              >
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-slate-900 dark:text-white">Ngẫu nhiên 30 câu</span>
+                  <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">~36 phút</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                  Luyện phản xạ đều các mảng kiến thức
+                </p>
+              </button>
+
+              <button
+                type="button"
+                data-count="50"
+                class="count-mode-btn text-left p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 transition-all cursor-pointer"
+              >
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-slate-900 dark:text-white">Ngẫu nhiên 50 câu</span>
+                  <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300">~60 phút</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                  Mô phỏng bài kiểm tra tổng hợp quy mô lớn
+                </p>
+              </button>
+
+              <button
+                type="button"
+                data-count="all"
+                class="count-mode-btn text-left p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 transition-all cursor-pointer"
+              >
+                <div class="flex items-center justify-between">
+                  <span class="font-bold text-slate-900 dark:text-white">Ôn toàn bộ (141 câu)</span>
+                  <span class="text-xs font-semibold px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-300">Câu 160 – 300</span>
+                </div>
+                <p class="text-xs text-slate-600 dark:text-slate-300 mt-1">
+                  Bao phủ trọn vẹn ngân hàng câu hỏi trong file
+                </p>
+              </button>
+            </div>
+          </div>
+
+          <!-- 2. Timer Mode -->
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-6 shadow-xs">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white mb-1">
+              2. Chế độ tính giờ
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 mb-4">
+              Có thể bật/tắt tính giờ ngay tại đây hoặc chuyển đổi nhanh trong khi đang làm bài
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <label class="flex items-start gap-3 p-4 rounded-xl border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 cursor-pointer transition-all" id="timerOnCard">
+                <input type="radio" name="timerEnabled" value="true" checked class="mt-1 accent-teal-700 w-4 h-4" />
+                <div>
+                  <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Có tính giờ (Đếm ngược)</div>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
+                    Tự động tính thời gian theo số câu (1,2 phút/câu), có thể tùy chỉnh phút.
+                  </p>
+                </div>
+              </label>
+
+              <label class="flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 cursor-pointer transition-all" id="timerOffCard">
+                <input type="radio" name="timerEnabled" value="false" class="mt-1 accent-teal-700 w-4 h-4" />
+                <div>
+                  <div class="font-bold text-slate-900 dark:text-white text-sm sm:text-base">Không tính giờ</div>
+                  <p class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">
+                    Thoải mái đọc kỹ từng câu, ghi chú và tự kiểm tra không áp lực thời gian.
+                  </p>
+                </div>
+              </label>
+            </div>
+
+            <div id="customMinutesRow" class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+              <label for="customMinutesInput" class="text-xs sm:text-sm font-medium text-slate-700 dark:text-slate-300">
+                Thời lượng làm bài (phút):
+              </label>
+              <div class="flex items-center gap-2">
+                <input
+                  id="customMinutesInput"
+                  type="number"
+                  min="1"
+                  max="300"
+                  value="24"
+                  class="w-24 px-3 py-1.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-white text-sm font-semibold tabular-nums focus:outline-none focus:ring-2 focus:ring-teal-600"
+                />
+                <span class="text-xs text-slate-500 dark:text-slate-400">phút</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right 5 cols: Shuffling, Layout & Self-Check Options -->
+        <div class="lg:col-span-5 space-y-5 sm:space-y-6">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-6 shadow-xs space-y-4">
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+              3. Tùy chọn xáo trộn &amp; hiển thị
+            </h3>
+
+            <!-- Shuffle Questions -->
+            <label class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 cursor-pointer">
+              <div>
+                <div class="text-sm font-semibold text-slate-900 dark:text-white">Xáo trộn thứ tự câu hỏi</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">Đảo ngẫu nhiên vị trí các câu trong phiên ôn</div>
+              </div>
+              <input id="shuffleQuestionsToggle" type="checkbox" checked class="w-4 h-4 accent-teal-700 rounded cursor-pointer" />
+            </label>
+
+            <!-- Shuffle Options -->
+            <label class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 cursor-pointer">
+              <div>
+                <div class="text-sm font-semibold text-slate-900 dark:text-white">Xáo trộn thứ tự phương án A/B/C/D</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">Đảo vị trí các lựa chọn trong từng câu hỏi</div>
+              </div>
+              <input id="shuffleOptionsToggle" type="checkbox" class="w-4 h-4 accent-teal-700 rounded cursor-pointer" />
+            </label>
+
+            <!-- Instant Feedback Toggle -->
+            <label class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 cursor-pointer">
+              <div>
+                <div class="text-sm font-semibold text-slate-900 dark:text-white">Xem đúng/sai ngay khi chọn</div>
+                <div class="text-xs text-slate-500 dark:text-slate-400">Hiển thị đáp án chuẩn ngay sau mỗi lần nhấp chọn</div>
+              </div>
+              <input id="instantFeedbackToggle" type="checkbox" class="w-4 h-4 accent-teal-700 rounded cursor-pointer" />
+            </label>
+
+            <!-- View Mode -->
+            <div class="pt-1">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                Kiểu hiển thị mặc định
+              </div>
+              <div class="grid grid-cols-2 gap-2">
+                <button
+                  type="button"
+                  data-view="single"
+                  class="view-mode-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 text-teal-900 dark:text-teal-200 transition-all"
+                >
+                  Từng câu một
+                </button>
+                <button
+                  type="button"
+                  data-view="all"
+                  class="view-mode-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-teal-500/60 transition-all"
+                >
+                  Tất cả câu hỏi
+                </button>
+              </div>
+            </div>
+
+            <!-- Grading Info Banner -->
+            <div class="p-3.5 rounded-xl bg-teal-50/80 dark:bg-teal-950/30 border border-teal-200/80 dark:border-teal-800/50 text-xs text-teal-950 dark:text-teal-200 leading-relaxed">
+              <strong>Chấm điểm tự động:</strong> Tích hợp bộ đáp án chuẩn môn Kinh tế chính trị Mác – Lênin cho toàn bộ 141 câu (Câu 160 – Câu 300), tính điểm thang 10, tỷ lệ % chính xác và tô màu đúng/sai trực quan.
+            </div>
+
+            <!-- Start Button -->
+            <button
+              id="startQuizBtn"
+              type="button"
+              class="w-full py-3.5 px-5 rounded-xl bg-teal-700 hover:bg-teal-800 active:scale-[0.99] dark:bg-teal-600 dark:hover:bg-teal-500 text-white font-bold text-sm sm:text-base shadow-sm flex items-center justify-center gap-2 transition-all cursor-pointer"
+            >
+              <span>Bắt đầu phiên ôn tập</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIZ / REVIEW SCREEN -->
+    <section id="quizScreen" class="hidden space-y-5">
+      <!-- Top Action Bar -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-3.5 sm:p-4 shadow-xs flex flex-wrap items-center justify-between gap-3">
+        <div class="flex flex-wrap items-center gap-2 sm:gap-3">
+          <button
+            id="backToSetupBtn"
+            type="button"
+            class="px-3 py-1.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 flex items-center gap-1.5 transition-colors"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Thiết lập lại</span>
+          </button>
+
+          <div class="text-xs sm:text-sm font-semibold text-slate-700 dark:text-slate-200 px-2">
+            Đã làm: <span id="answeredCounter" class="text-teal-700 dark:text-teal-400 font-bold tabular-nums">0</span>/<span id="totalSessionCounter" class="tabular-nums">20</span>
+          </div>
+
+          <div class="hidden md:flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-400">
+            <span>•</span>
+            <span>Gắn cờ: <strong id="flaggedCounter" class="text-amber-600 dark:text-amber-400 tabular-nums">0</strong></span>
+            <span>•</span>
+            <span>Đã thuộc: <strong id="masteredCounter" class="text-emerald-600 dark:text-emerald-400 tabular-nums">0</strong></span>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Switch display mode during session -->
+          <div class="inline-flex rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 border border-slate-200/70 dark:border-slate-700/70">
+            <button
+              id="sessionSingleViewBtn"
+              type="button"
+              class="px-2.5 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-teal-800 dark:text-teal-300 shadow-2xs transition-all"
+            >
+              Từng câu
+            </button>
+            <button
+              id="sessionAllViewBtn"
+              type="button"
+              class="px-2.5 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all"
+            >
+              Tất cả câu hỏi
+            </button>
+          </div>
+
+          <!-- Toggle navigator drawer on mobile/tablet -->
+          <button
+            id="toggleNavDrawerBtn"
+            type="button"
+            class="lg:hidden px-3 py-1.5 rounded-xl text-xs font-semibold bg-teal-50 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 border border-teal-200 dark:border-teal-800 flex items-center gap-1"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h7" />
+            </svg>
+            <span>DS câu</span>
+          </button>
+
+          <button
+            id="finishSessionBtn"
+            type="button"
+            class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white shadow-2xs transition-colors"
+          >
+            Nộp bài &amp; Chấm điểm
+          </button>
+        </div>
+      </div>
+
+      <!-- Score Result Banner (shown after grading) -->
+      <div id="gradedBanner" class="hidden rounded-2xl bg-white dark:bg-slate-900 border-2 border-teal-600/40 dark:border-teal-500/40 p-5 sm:p-6 shadow-xs">
+        <div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+          <div class="flex flex-wrap items-center gap-4 sm:gap-6">
+            <div class="px-4 py-3 rounded-2xl bg-teal-700 dark:bg-teal-600 text-white text-center min-w-[110px]">
+              <div class="text-[11px] uppercase tracking-wider font-semibold opacity-90">Điểm số</div>
+              <div id="bannerScore10" class="text-2xl sm:text-3xl font-extrabold tabular-nums">0.00</div>
+              <div class="text-[11px] opacity-90">/ 10 điểm</div>
+            </div>
+            <div class="space-y-1">
+              <div id="bannerAccuracyTitle" class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+                Kết quả bài làm
+              </div>
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs sm:text-sm font-semibold tabular-nums">
+                <span class="text-emerald-600 dark:text-emerald-400">✓ Đúng: <span id="bannerCorrectCount">0</span></span>
+                <span class="text-rose-600 dark:text-rose-400">✕ Sai: <span id="bannerWrongCount">0</span></span>
+                <span class="text-slate-500 dark:text-slate-400">• Chưa làm: <span id="bannerUnansweredCount">0</span></span>
+                <span class="text-teal-700 dark:text-teal-400">• Độ chính xác: <span id="bannerPercent">0%</span></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <button
+              id="openFullSummaryBtn"
+              type="button"
+              class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition-colors"
+            >
+              Xem báo cáo chi tiết
+            </button>
+            <button
+              id="retrySameSessionBtn"
+              type="button"
+              class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors"
+            >
+              Làm lại phiên này
+            </button>
+          </div>
+        </div>
+
+        <!-- Review Filter Tabs -->
+        <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 mr-1">Lọc câu hỏi:</span>
+          <button
+            type="button"
+            data-review-filter="all"
+            class="review-filter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-teal-700 text-white transition-colors"
+          >
+            Tất cả
+          </button>
+          <button
+            type="button"
+            data-review-filter="wrong_or_blank"
+            class="review-filter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition-colors"
+          >
+            Câu sai / Chưa làm
+          </button>
+          <button
+            type="button"
+            data-review-filter="correct"
+            class="review-filter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-emerald-50 dark:hover:bg-emerald-950/50 transition-colors"
+          >
+            Câu đúng
+          </button>
+        </div>
+      </div>
+
+      <!-- Progress bar -->
+      <div class="w-full h-2 rounded-full bg-slate-200/80 dark:bg-slate-800 overflow-hidden">
+        <div id="sessionProgressBar" class="h-full bg-teal-600 dark:bg-teal-500 transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <!-- Main Quiz Layout: Question Area + Question Navigator -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Left 8 cols: Questions Container -->
+        <div id="questionsContainer" class="lg:col-span-8 space-y-5"></div>
+
+        <!-- Right 4 cols: Question Navigator -->
+        <aside id="navigatorPanel" class="lg:col-span-4 lg:sticky lg:top-20 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-4 sm:p-5 shadow-xs space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+              Bảng điều hướng câu hỏi
+            </h3>
+            <span id="navFilterBadge" class="text-[11px] font-medium text-slate-500 dark:text-slate-400"></span>
+          </div>
+
+          <!-- Legend -->
+          <div id="navigatorLegend" class="grid grid-cols-2 gap-2 text-[11px] text-slate-600 dark:text-slate-300">
+            <div class="flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-teal-600 inline-block shrink-0"></span>
+              <span>Đã chọn đáp án</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-amber-400 inline-block shrink-0"></span>
+              <span>Gắn cờ xem lại</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm bg-emerald-500 inline-block shrink-0"></span>
+              <span>Đã đánh dấu thuộc</span>
+            </div>
+            <div class="flex items-center gap-1.5">
+              <span class="w-3 h-3 rounded-sm border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 inline-block shrink-0"></span>
+              <span>Chưa chọn</span>
+            </div>
+          </div>
+
+          <!-- Navigator Grid -->
+          <div id="navigatorGrid" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-6 gap-1.5 max-h-[360px] overflow-y-auto pr-1"></div>
+
+          <!-- Keyboard Shortcuts Hint -->
+          <div class="pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400 space-y-1">
+            <div class="font-semibold text-slate-600 dark:text-slate-300">Phím tắt (chế độ từng câu):</div>
+            <div>• Phím <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">1–4</kbd> hoặc <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">A–D</kbd>: chọn phương án</div>
+            <div>• Mũi tên <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">←</kbd> / <kbd class="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 font-mono">→</kbd>: câu trước / câu tiếp theo</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- SUMMARY SCREEN -->
+    <section id="summaryScreen" class="hidden space-y-6">
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 sm:p-8 shadow-xs space-y-6">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-b border-slate-100 dark:border-slate-800 pb-5">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-teal-50 dark:bg-teal-950/60 text-teal-800 dark:text-teal-300 border border-teal-200/70 dark:border-teal-800/60 mb-2">
+              Báo cáo phiên ôn tập
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white">
+              Tổng kết tiến độ làm bài
+            </h2>
+          </div>
+          <div class="flex flex-wrap gap-2.5">
+            <button
+              id="resumeReviewBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition-colors"
+            >
+              Quay lại xem bài
+            </button>
+            <button
+              id="newSessionFromSummaryBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors"
+            >
+              Tạo phiên mới
+            </button>
+          </div>
+        </div>
+
+        <!-- Summary Metrics -->
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4">
+          <div class="p-4 rounded-xl bg-teal-50/70 dark:bg-teal-950/30 border border-teal-200/70 dark:border-teal-800/60">
+            <div class="text-xs text-teal-800 dark:text-teal-300 font-medium">Điểm số (Thang 10)</div>
+            <div id="sumScore10" class="text-2xl font-extrabold text-teal-700 dark:text-teal-300 mt-1 tabular-nums">0.00</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div class="text-xs text-emerald-700 dark:text-emerald-400 font-medium">Số câu đúng</div>
+            <div id="sumCorrect" class="text-2xl font-bold text-emerald-600 dark:text-emerald-400 mt-1 tabular-nums">0</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div class="text-xs text-rose-700 dark:text-rose-400 font-medium">Số câu sai</div>
+            <div id="sumWrong" class="text-2xl font-bold text-rose-600 dark:text-rose-400 mt-1 tabular-nums">0</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Chưa làm / Tỷ lệ đúng</div>
+            <div id="sumUnansweredPct" class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white mt-1 tabular-nums">0 • 0%</div>
+          </div>
+          <div class="p-4 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70 col-span-2 sm:col-span-1">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Thời gian đã dùng</div>
+            <div id="sumTimeUsed" class="text-2xl font-bold text-slate-900 dark:text-white mt-1 tabular-nums">00:00</div>
+          </div>
+        </div>
+
+        <!-- Detailed Session List -->
+        <div class="space-y-3">
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">
+            Chi tiết lựa chọn &amp; ghi chú trong phiên
+          </h3>
+          <div id="summaryItemsList" class="divide-y divide-slate-200/80 dark:divide-slate-800 border border-slate-200/80 dark:border-slate-800 rounded-xl overflow-hidden"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-200/80 dark:border-slate-800/80 py-4 px-4 text-center text-xs text-slate-500 dark:text-slate-400">
+    Ứng dụng ôn tập Kinh tế chính trị Mác – Lênin (Câu 160 – Câu 300) • Nội dung giữ nguyên văn từ tài liệu CKI.pdf
+  </footer>
+
+  <script>
+    /**
+     * Full verbatim question bank from CKI.pdf: Question 160 to Question 300 (141 questions).
+     * Each entry preserves the exact question number, prompt text, and options A, B, C, D.
+     */
+    const ALL_QUESTIONS = [
+      {
+        num: 160,
+        q: "Lý luận nào của C.Mác không chỉ vạch rõ bản chất quan hệ sản xuất tư bản chủ nghĩa trong nông nghiệp mà còn là cơ sở khoa học để xây dựng các chính sách thuế đối với nông nghiệp và các ngành khác có liên quan đến đất đai đạt hiệu quả cao?",
+        options: {
+          A: "Lý luận về sản xuất hàng hóa.",
+          B: "Lý luận về đặc điểm kinh tế của độc quyền nhà nước trong chủ nghĩa tư bản.",
+          C: "Lý luận địa tô tư bản chủ nghĩa.",
+          D: "Lý luận về thuế tô."
+        }
+      },
+      {
+        num: 161,
+        q: "Điền từ thích hợp vào chỗ trống: “Tự do cạnh tranh đẻ ra tập trung sản xuất và sự tập trung sản xuất này, khi phát triển tới một mức độ nhất định, lại dẫn tới...\"",
+        options: {
+          A: "Phá sản.",
+          B: "Chủ nghĩa xã hội.",
+          C: "Độc quyền.",
+          D: "Khủng hoảng."
+        }
+      },
+      {
+        num: 162,
+        q: "Theo kinh tế chính trị Mác - Lênin, khi xét về trình độ phát triển thì chủ nghĩa tư bản độc quyền là:",
+        options: {
+          A: "Giai đoạn phát triển cao của chủ nghĩa tư bản.",
+          B: "Một phương thức sản xuất.",
+          C: "Một hình thái kinh tế xã hội.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 163,
+        q: "Theo kinh tế chính trị Mác - Lênin, chủ nghĩa tư bản độc quyền xuất hiện vào khoảng thời gian nào?",
+        options: {
+          A: "Cuối thế kỷ XIX đầu thế kỷ XX.",
+          B: "Cuối thế kỷ XVIII đầu thế kỷ XIX.",
+          C: "Giữa thế kỷ XX đầu thế kỷ XXI.",
+          D: "Cuối thế kỷ XX đầu thế kỷ XXI."
+        }
+      },
+      {
+        num: 164,
+        q: "Theo kinh tế chính trị Mác - Lênin, tổ chức độc quyền xuất hiện do nguyên nhân chủ yếu nào?",
+        options: {
+          A: "Sự phân hóa giàu nghèo trong xã hội tư bản.",
+          B: "Mâu thuẫn giai cấp đối kháng gay gắt đến mức không thể điều hòa được.",
+          C: "Do sự phát triển của lực lượng sản xuất.",
+          D: "Sự lạc hậu của quan hệ sản xuất tư bản chủ nghĩa."
+        }
+      },
+      {
+        num: 165,
+        q: "Theo kinh tế chính trị Mác - Lênin, tổ chức độc quyền xuất hiện do nguyên nhân chủ yếu nào?",
+        options: {
+          A: "Do cạnh tranh.",
+          B: "Sự phân hóa giàu nghèo trong xã hội tư bản.",
+          C: "Mâu thuẫn giai cấp đối kháng gay gắt đến mức không thể điều hòa được.",
+          D: "Sự lạc hậu của quan hệ sản xuất tư bản chủ nghĩa."
+        }
+      },
+      {
+        num: 166,
+        q: "Theo kinh tế chính trị Mác - Lênin, tổ chức độc quyền xuất hiện do nguyên nhân chủ yếu nào?",
+        options: {
+          A: "Sự phân hóa giàu nghèo trong xã hội tư bản.",
+          B: "Do khủng hoảng và sự phát triển của hệ thống tín dụng.",
+          C: "Mâu thuẫn giai cấp đối kháng gay gắt đến mức không thể điều hòa được.",
+          D: "Sự lạc hậu của quan hệ sản xuất tư bản chủ nghĩa."
+        }
+      },
+      {
+        num: 167,
+        q: "Theo kinh tế chính trị Mác - Lênin, tổ chức độc quyền xuất hiện do nguyên nhân chủ yếu nào?",
+        options: {
+          A: "Do cạnh tranh.",
+          B: "Do sự phát triển của lực lượng sản xuất.",
+          C: "Do khủng hoảng và sự phát triển của hệ thống tín dụng.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 168,
+        q: "Theo kinh tế chính trị Mác - Lênin, giá cả độc quyền bao gồm:",
+        options: {
+          A: "Giá cả độc quyền thấp (khi bán) và giá cả độc quyền thấp (khi mua).",
+          B: "Giá cả độc quyền cao (khi bán) và giá cả độc quyền thấp (khi mua).",
+          C: "Giá cả độc quyền cao (khi bán) và giá cả độc quyền cao (khi mua).",
+          D: "Giá cả độc quyền thấp (khi bán) và giá cả độc quyền cao (khi mua)."
+        }
+      },
+      {
+        num: 169,
+        q: "Theo kinh tế chính trị Mác - Lênin, độc quyền nhà nước trong chủ nghĩa tư bản ra đời do nguyên nhân chủ yếu nào?",
+        options: {
+          A: "Do yêu cầu của người lao động.",
+          B: "Xuất hiện những cơ cấu kinh tế lớn đòi hỏi phải có sự điều tiết về sản xuất và phân phối từ một trung tâm.",
+          C: "Giai cấp tư sản bắt buộc nhà nước phải thực hiện quản lý sản xuất, vì nhà nước tư bản chủ nghĩa là do giai cấp tư sản lập ra.",
+          D: "Vì điều đó đem lại quyền lợi kinh tế cho bộ máy nhà nước, tăng thu nhập cho đội ngũ công chức và những người đứng đầu trong chính quyền."
+        }
+      },
+      {
+        num: 170,
+        q: "Theo kinh tế chính trị Mác - Lênin, mục đích ra đời của chủ nghĩa tư bản độc quyền nhà nước là:",
+        options: {
+          A: "Giúp nhà nước thâu tóm lợi nhuận của các nhà tư bản.",
+          B: "Phục vụ lợi ích giai cấp công nhân và nhân dân lao động.",
+          C: "Phục vụ lợi ích của các tổ chức độc quyền tư nhân và tiếp tục duy trì, phát triển chủ nghĩa tư bản.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 171,
+        q: "Theo kinh tế chính trị Mác - Lênin, tác động tích cực của độc quyền trong nền kinh tế thị trường là:",
+        options: {
+          A: "Độc quyền có thể làm tăng năng suất lao động, nâng cao năng lực cạnh tranh của bản thân tổ chức độc quyền.",
+          B: "Độc quyền tạo được sức mạnh kinh tế góp phần thúc đẩy nền kinh tế phát triển theo hướng sản xuất lớn hiện đại.",
+          C: "Độc quyền tạo ra khả năng to lớn trong việc nghiên cứu và triển khai các hoạt động khoa học - kỹ thuật, thúc đẩy sự tiến bộ kỹ thuật.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 172,
+        q: "Theo kinh tế chính trị Mác - Lênin, tác động tích cực của độc quyền trong nền kinh tế thị trường là:",
+        options: {
+          A: "Độc quyền có thể duy trì năng suất lao động, triệt tiêu cạnh tranh của nền kinh tế thị trường.",
+          B: "Độc quyền tạo được sức mạnh kinh tế góp phần thúc đẩy nền kinh tế tư bản phát triển theo định hướng xã hội chủ nghĩa.",
+          C: "Độc quyền có thể làm tăng năng suất lao động, nâng cao năng lực cạnh tranh của bản thân tổ chức độc quyền.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 173,
+        q: "Theo kinh tế chính trị Mác - Lênin, tác động tiêu cực của độc quyền trong nền kinh tế thị trường là:",
+        options: {
+          A: "Độc quyền có thể làm tăng năng suất lao động, nhưng lại tăng cạnh tranh của nền kinh tế thị trường.",
+          B: "Độc quyền tạo được sức mạnh kinh tế đẩy nền kinh tế phát triển theo định hướng xã hội chủ nghĩa.",
+          C: "Độc quyền có thể kìm hãm sự tiến bộ kỹ thuật, theo đó kìm hãm sự phát triển kinh tế - xã hội.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 174,
+        q: "Theo kinh tế chính trị Mác - Lênin, những hình thức cạnh tranh mới xuất hiện trong giai đoạn chủ nghĩa tư bản độc quyền là:",
+        options: {
+          A: "Cạnh tranh giữa các tổ chức độc quyền với nhau.",
+          B: "Cạnh tranh trong nội bộ các tổ chức độc quyền.",
+          C: "Cạnh tranh giữa các tổ chức độc quyền với các doanh nghiệp ngoài độc quyền.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 175,
+        q: "Theo kinh tế chính trị Mác - Lênin, các hình thức độc quyền cơ bản được sắp xếp từ thấp đến cao:",
+        options: {
+          A: "Cartel, Trust, Consortium, Syndicate.",
+          B: "Trust, Consortium, Syndicate, Cartel.",
+          C: "Cartel, Syndicate, Trust, Consortium.",
+          D: "Consortium, Syndicate, Cartel, Trust."
+        }
+      },
+      {
+        num: 176,
+        q: "Theo kinh tế chính trị Mác - Lênin, trong các hình thức độc quyền cơ bản sau, hình thức độc quyền nào là hình thức cao nhất?",
+        options: {
+          A: "Cartel.",
+          B: "Consortium.",
+          C: "Trust.",
+          D: "Syndicate."
+        }
+      },
+      {
+        num: 177,
+        q: "Theo kinh tế chính trị Mác - Lênin, trong các hình thức độc quyền cơ bản sau, hình thức độc quyền nào là hình thức thấp nhất?",
+        options: {
+          A: "Consortium.",
+          B: "Trust.",
+          C: "Syndicate.",
+          D: "Cartel."
+        }
+      },
+      {
+        num: 178,
+        q: "Theo kinh tế chính trị Mác - Lênin, khi những thành viên ở vào vị trí bất lợi đã rút khỏi Cartel dẫn tới kết quả là:",
+        options: {
+          A: "Thực hiện đúng kỳ hạn.",
+          B: "Liên minh chặt chẽ hơn.",
+          C: "Bao gồm tất cả các đáp án.",
+          D: "Tan vỡ trước kỳ hạn."
+        }
+      },
+      {
+        num: 179,
+        q: "Theo kinh tế chính trị Mác - Lênin, các xí nghiệp tư bản tham gia Syndicate độc lập về:",
+        options: {
+          A: "Sản xuất và lưu thông hàng hoá.",
+          B: "Tổ chức và quản lý.",
+          C: "Sản xuất.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 180,
+        q: "Theo kinh tế chính trị Mác - Lênin, mục đích của hình thức độc quyền Syndicate là:",
+        options: {
+          A: "Ký hiệp nghị thoả thuận về quy mô sản lượng, thị trường tiêu thụ, kỳ hạn thanh toán.",
+          B: "Loại trừ các đối thủ cạnh tranh trong một ngành sản xuất.",
+          C: "Thống nhất đầu mối mua và bán để mua nguyên liệu với giá rẻ, bán hàng hoá với giá đắt nhằm thu lợi nhuận độc quyền cao.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 181,
+        q: "Trong xã hội tư bản, các chủ thể tham gia vào Consortium gồm:",
+        options: {
+          A: "Các nhà tư bản độc lập.",
+          B: "Các xí nghiệp tư bản lớn và các tổ chức Syndicate, trust thuộc các ngành khác nhau.",
+          C: "Các chủ thể sản xuất kinh doanh của xã hội.",
+          D: "Những xí nghiệp nhỏ và các xưởng thủ công."
+        }
+      },
+      {
+        num: 182,
+        q: "Trong nền kinh tế thị trường tư bản chủ nghĩa, các tổ chức độc quyền công nghiệp thâm nhập vào lĩnh vực ngân hàng bằng biện pháp:",
+        options: {
+          A: "Tự lập ra các định chế tài chính quốc tế để phục vụ cho mình.",
+          B: "Lập ra các quỹ tiết kiệm để phục vụ cho mình.",
+          C: "Mua cổ phần của các ngân hàng lớn để chi phối hoạt động của ngân hàng.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 183,
+        q: "Trong giai đoạn chủ nghĩa tư bản độc quyền, nhóm nhỏ nào có thể chi phối toàn bộ đời sống kinh tế và chính trị của xã hội tư bản hiện đại?",
+        options: {
+          A: "Đầu sỏ tài chính.",
+          B: "Trùm tài chính.",
+          C: "Tài phiệt.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 184,
+        q: "Theo kinh tế chính trị Mác - Lênin, thực chất của “chế độ tham dự là:",
+        options: {
+          A: "Một nhà tài chính lớn mua số cổ phiếu khống chế, chi phối một công ty lớn nhất – “công ty mẹ”; sau đó dùng công ty này mua được cổ phiếu khống chế ở công ty con; “công ty con” đến lượt nó lại chi phối các “công ty cháu\".",
+          B: "Một nhà tài chính mua số ít cổ phiếu để tham gia vào hội đồng quản trị của một công ty lớn nhất – “công ty mẹ”; sau đó dùng công ty này mua được cổ phiếu ở công ty con; “công ty con đến lượt nó lại chi phối các  công ty cháu”.",
+          C: "Một nhà tài chính lớn mua số ít cổ phiếu ở nhiều công ty lớn nhất – “công ty mẹ”; sau đó dùng công ty này mua được cổ phiếu ở các công ty con; “công ty con” đến lượt nó lại chi phối các “công ty cháu\".",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 185,
+        q: "Theo kinh tế chính trị Mác - Lênin, xuất khẩu tư bản là đặc điểm kinh tế cơ bản của:",
+        options: {
+          A: "Chủ nghĩa tư bản độc quyền.",
+          B: "Chủ nghĩa tư bản tự do cạnh tranh.",
+          C: "Phương thức sản xuất chiếm hữu nô lệ.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 186,
+        q: "Theo kinh tế chính trị Mác - Lênin, thực chất của xuất khẩu tư bản là:",
+        options: {
+          A: "Đầu tư tư bản ra nước ngoài.",
+          B: "Xuất khẩu lao động.",
+          C: "Xuất khẩu hàng hoá.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 187,
+        q: "Theo kinh tế chính trị Mác - Lênin, hình thức đầu tư trực tiếp là:",
+        options: {
+          A: "Là hình thức xuất khẩu tư bản để xây dựng những xí nghiệp mới hoặc mua lại những xí nghiệp đang hoạt động ở nước nhận đầu tư để trực tiếp kinh doanh thu lợi nhuận cao.",
+          B: "Là hình thức đầu tư thông qua việc cho vay để thu lợi tức, mua cổ phần, cổ phiếu, trái phiếu, các giấy tờ có giá khác.",
+          C: "Là hình thức xuất khẩu hàng hóa để trực tiếp kinh doanh thu lợi nhuận cao.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 188,
+        q: "Theo kinh tế chính trị Mác - Lênin, hình thức xuất khẩu tư bản nào mà nhà đầu tư phải trực tiếp tham gia quản lý hoạt động đầu tư?",
+        options: {
+          A: "Đầu tư gián tiếp.",
+          B: "Đầu tư trực tiếp.",
+          C: "Cho vay lấy lãi.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 189,
+        q: "Ngày 25/3/2008, Samsung Electronics Việt Nam được trao giấy chứng nhận đầu tư tại Bắc Ninh với tổng số vốn 670 triệu USD. Số tiền trên là hình thức xuất khẩu tư bản nào?",
+        options: {
+          A: "Đầu tư trực tiếp.",
+          B: "Đầu tư gián tiếp.",
+          C: "Không thuộc hình thức nào.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 190,
+        q: "Theo kinh tế chính trị Mác - Lênin, hình thức xuất khẩu tư bản nào mà nhà đầu tư không trực tiếp tham gia quản lý hoạt động đầu tư?",
+        options: {
+          A: "Đầu tư gián tiếp.",
+          B: "Đầu tư trực tiếp.",
+          C: "Đầu tư xây dựng cơ sở hạ tầng.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 191,
+        q: "Theo kinh tế chính trị Mác - Lênin, do đâu mà các tổ chức độc quyền áp đặt được giá cả độc quyền?",
+        options: {
+          A: "Do chiếm được vị trí độc quyền về sản xuất và tiêu thụ hàng hoá.",
+          B: "Do không chiếm được vị trí độc quyền về sản xuất và tiêu thụ hàng hoá.",
+          C: "Do sự phát triển của doanh nghiệp nhỏ và vừa không có khả năng cạnh tranh với các tổ chức độc quyền.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 192,
+        q: "Theo kinh tế chính trị Mác - Lênin, nguyên nhân hình thành chủ nghĩa tư bản độc quyền nhà nước là:",
+        options: {
+          A: "Tích tụ và tập trung vốn càng lớn thì tích tụ và tập trung sản xuất càng cao, sinh ra những cơ cấu kinh tế to lớn đòi hỏi phải có sự điều tiết về sản xuất và phân phối từ một trung tâm.",
+          B: "Chủ nghĩa tư bản độc quyền nhà nước là một phương thức sản xuất của xã hội loài người.",
+          C: "Một trong những nguyên nhân làm xuất hiện chủ nghĩa tư bản độc quyền nhà nước là sự cạnh tranh gay gắt giữa các xí nghiệp tư bản có quy mô lớn.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 193,
+        q: "Theo kinh tế chính trị Mác - Lênin, tác động tích cực của độc quyền trong nền kinh tế thị trường là:",
+        options: {
+          A: "Độc quyền có thể tăng năng suất lao động, nâng cao năng lực cạnh tranh của bản thân tổ chức độc quyền.",
+          B: "Độc quyền có thể duy trì năng suất lao động, triệt tiêu cạnh tranh của nền kinh tế thị trường.",
+          C: "Độc quyền tạo được sức mạnh kinh tế góp phần thúc đẩy nền kinh tế tư bản phát triển theo định hướng xã hội chủ nghĩa.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 194,
+        q: "Theo kinh tế chính trị Mác - Lênin, tác động tiêu cực của độc quyền trong nền kinh tế thị trường là:",
+        options: {
+          A: "Độc quyền xuất hiện làm cho cạnh tranh không hoàn hảo gây thiệt hại cho người tiêu dùng và xã hội.",
+          B: "Độc quyền có thể làm tăng năng suất lao động, nhưng lại triệt tiêu cạnh tranh của nền kinh tế thị trường.",
+          C: "Độc quyền tạo được sức mạnh kinh tế góp phần thúc đẩy nền kinh tế tư bản phát triển theo định hướng xã hội chủ nghĩa.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 195,
+        q: "Theo kinh tế chính trị Mác - Lênin, độc quyền có tác động như thế nào đến cạnh tranh:",
+        options: {
+          A: "Độc quyền làm cho cạnh tranh trở nên đa dạng, gay gắt hơn.",
+          B: "Độc quyền sẽ thủ tiêu cạnh tranh dẫn đến sự ra đời của các tổ chức độc quyền quy mô lớn.",
+          C: "Độc quyền làm giảm cạnh tranh.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 196,
+        q: "Tương quan so sánh giữa tổng lợi nhuận và tổng giá trị thặng dư trong chủ nghĩa tư bản độc quyền là?",
+        options: {
+          A: "Tổng lợi nhuận bằng tổng giá trị thặng dư.",
+          B: "Tổng lợi nhuận lớn hơn tổng giá trị thặng dư.",
+          C: "Tổng lợi nhuận nhỏ hơn tổng giá trị thặng dư.",
+          D: "Tổng lợi nhuận có thể lớn hơn hoặc nhỏ hơn tổng giá trị thặng dư."
+        }
+      },
+      {
+        num: 197,
+        q: "Theo kinh tế chính trị Mác - Lênin, các xí nghiệp tư bản tham gia cartel độc lập về:",
+        options: {
+          A: "Tiêu chuẩn đo lường chất lượng hàng hoá.",
+          B: "Sản xuất và lưu thông hàng hoá.",
+          C: "Tổ chức và quản lý.",
+          D: "Sản xuất và quản lý."
+        }
+      },
+      {
+        num: 198,
+        q: "Theo kinh tế chính trị Mác - Lênin, mục đích của xuất khẩu tư bản là:",
+        options: {
+          A: "Thu được giá trị thặng dư và các nguồn lợi nhuận khác ở nước nhập khẩu tư bản.",
+          B: "Khai hoá văn minh ở các nước nhập khẩu tư bản.",
+          C: "Giúp đỡ các nước nhập khẩu tư bản phát triển kinh tế - xã hội.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 199,
+        q: "Trong thời gian qua Việt Nam đã nhận được một số khoản vay của một số chính phủ và các tổ chức tài chính quốc tế với lãi suất 0%. Vậy những khoản vay trên thuộc hình thức xuất khẩu tư bản nào?",
+        options: {
+          A: "Đầu tư gián tiếp.",
+          B: "Đầu tư trực tiếp.",
+          C: "Không thuộc hình thức nào.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 200,
+        q: "Ở giai đoạn đầu của chủ nghĩa tư bản độc quyền luồng tư bản xuất khẩu chủ yếu chảy từ:",
+        options: {
+          A: "Từ các nước tư bản phát triển sang các nước phát triển.",
+          B: "Từ các nước tư bản phát triển sang các nước kém phát triển.",
+          C: "Từ các nước tư bản chưa phát triển sang các nước kém phát triển.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 201,
+        q: "Theo kinh tế chính trị Mác - Lênin, phương thức sản xuất tư bản chủ nghĩa có những giai đoạn:",
+        options: {
+          A: "Chủ nghĩa tư bản tự do cạnh tranh và chủ nghĩa tư bản độc quyền.",
+          B: "Chủ nghĩa tư bản hiện đại và chủ nghĩa tư bản độc quyền.",
+          C: "Chủ nghĩa tư bản hiện đại và chủ nghĩa tư bản tự do cạnh tranh.",
+          D: "Chủ nghĩa tư bản ngày nay và chủ nghĩa tư bản độc quyền."
+        }
+      },
+      {
+        num: 202,
+        q: "Theo kinh tế chính trị Mác - Lênin, chủ nghĩa tư bản độc quyền là:",
+        options: {
+          A: "Một phương thức sản xuất mới.",
+          B: "Một hình thái kinh tế - xã hội.",
+          C: "Một giai đoạn phát triển của phương thức sản xuất tư bản chủ nghĩa.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 203,
+        q: "Theo kinh tế chính trị Mác - Lênin, trong chủ nghĩa tư bản độc quyền, hình thức biểu hiện của quy luật giá trị là:",
+        options: {
+          A: "Quy luật giá cả độc quyền.",
+          B: "Quy luật giá cả sản xuất.",
+          C: "Quy luật lợi nhuận bình quân.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 204,
+        q: "Theo kinh tế chính trị Mác - Lênin, xuất khẩu hàng hoá là:",
+        options: {
+          A: "Đầu tư trực tiếp.",
+          B: "Xuất khẩu giá trị ra nước ngoài nhằm thu lợi nhuận độc quyền cao và các nguồn lợi nhuận khác ở các nước nhập khẩu tư bản.",
+          C: "Đưa hàng hoá ra bán ở nước ngoài để thực hiện giá trị.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 205,
+        q: "Trong giai đoạn chủ nghĩa tư bản độc quyền, quy luật giá trị thặng dư biểu hiện:",
+        options: {
+          A: "Quy luật lợi nhuận độc quyền cao.",
+          B: "Quy luật giá cả độc quyền.",
+          C: "Quy luật giá cả sản xuất.",
+          D: "Quy luật tỷ suất lợi nhuận bình quân."
+        }
+      },
+      {
+        num: 206,
+        q: "Kinh tế thị trường định hướng xã hội chủ nghĩa là:",
+        options: {
+          A: "Nền kinh tế được vận hành theo cơ chế thị trường, chịu sự tác động, điều tiết của các quy luật thị trường.",
+          B: "Là tổng hoà những quan hệ kinh tế.",
+          C: "Phương thức cơ bản để phân phối và sử dụng các nguồn vốn, tài nguyên.",
+          D: "Nền kinh tế vận hành theo các quy luật của thị trường, có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo."
+        }
+      },
+      {
+        num: 207,
+        q: "Nền kinh tế vận hành theo các quy luật của thị trường, có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam lãnh đạo, được gọi là:",
+        options: {
+          A: "Kinh tế tự nhiên.",
+          B: "Kinh tế kế hoạch hoá tập trung.",
+          C: "Kinh tế tự cung, tự cấp.",
+          D: "Kinh tế thị trường định hướng xã hội chủ nghĩa."
+        }
+      },
+      {
+        num: 208,
+        q: "Để phát triển thành công kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam cần phải:",
+        options: {
+          A: "Có vai trò điều tiết của Đảng Cộng sản Việt Nam và sự lãnh đạo của Nhà nước, sự làm chủ của nhân dân.",
+          B: "Có vai trò điều tiết của Nhà nước đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam và phát huy vai trò của nhân dân.",
+          C: "Thực hiện nâng cao năng lực lãnh đạo của nhân dân, sự điều tiết của Đảng Cộng sản Việt Nam và phát huy vai trò của các chuyên gia kinh tế.",
+          D: "Thực hiện nâng cao năng lực lãnh đạo của Nhà nước, quản lý của Đảng Cộng sản Việt Nam và phát huy vai trò của lực lượng trí thức trẻ."
+        }
+      },
+      {
+        num: 209,
+        q: "Mô hình kinh tế tổng quát của thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta là:",
+        options: {
+          A: "Kinh tế thị trường tư bản chủ nghĩa.",
+          B: "Kinh tế tự cung, tự cấp.",
+          C: "Kinh tế kế hoạch hoá tập trung.",
+          D: "Kinh tế thị trường định hướng xã hội chủ nghĩa."
+        }
+      },
+      {
+        num: 210,
+        q: "Tính tất yếu khách quan của việc phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là:",
+        options: {
+          A: "Phù hợp với xu hướng phát triển khách quan.",
+          B: "Do tính ưu việt của kinh tế thị trường.",
+          C: "Kinh tế thị trường định hướng xã hội chủ nghĩa phù hợp với nguyện vọng mong muốn nhân dân Việt Nam.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 211,
+        q: "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa là tất yếu ở Việt Nam không xuất phát từ lý do nào sau đây?",
+        options: {
+          A: "Phù hợp với xu hướng phát triển khách quan của Việt Nam.",
+          B: "Thúc đẩy phát triển Việt Nam định hướng xã hội chủ nghĩa.",
+          C: "Phù hợp với nguyện vọng mong muốn Nhân dân Việt Nam.",
+          D: "Xu hướng tự khắc phục các thất bại và khuyết tật của thị trường, không cần sự can thiệp của nhà nước."
+        }
+      },
+      {
+        num: 212,
+        q: "Đối với Việt Nam, nền kinh tế nào thúc đẩy lực lượng sản xuất phát triển nhanh, hiệu quả?",
+        options: {
+          A: "Kinh tế phi thị trường.",
+          B: "Kinh tế kế hoạch hoá tập trung.",
+          C: "Kinh tế tự cung, tự cấp.",
+          D: "Kinh tế thị trường định hướng xã hội chủ nghĩa."
+        }
+      },
+      {
+        num: 213,
+        q: "Phát triển kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam sẽ phá vỡ:",
+        options: {
+          A: "Tính chất xã hội hóa cao của lực lượng sản xuất.",
+          B: "Tính chất phát triển cao của cơ sở hạ tầng.",
+          C: "Tính chất tự cấp, tự túc, lạc hậu của nền kinh tế.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 214,
+        q: "Một trong những mục tiêu của kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là:",
+        options: {
+          A: "Chiếm hữu nguồn lực của quá trình sản xuất, nâng cao đời sống giai cấp tư sản.",
+          B: "Chỉ phục vụ lợi ích cho các tập đoàn doanh nghiệp, nâng cao đời sống trí thức.",
+          C: "Chỉ bảo vệ các nhà đầu tư, doanh nghiệp, nâng cao đời sống của một số công nhân trong doanh nghiệp.",
+          D: "Nâng cao đời sống nhân dân, thực hiện “dân giàu, nước mạnh, dân chủ, công bằng, văn minh\"."
+        }
+      },
+      {
+        num: 215,
+        q: "Một trong những mục tiêu của kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là:",
+        options: {
+          A: "Chiếm hữu nguồn lực của quá trình sản xuất, nâng cao đời sống giai cấp tư sản.",
+          B: "Phát triển lực lượng sản xuất, xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội.",
+          C: "Chỉ phục vụ lợi ích cho các tập đoàn doanh nghiệp, nâng cao đời sống một bộ phận Nhân dân.",
+          D: "Chỉ bảo vệ các nhà đầu tư, doanh nghiệp, nâng cao đời sống của một số công nhân trong doanh nghiệp."
+        }
+      },
+      {
+        num: 216,
+        q: "Quan hệ giữa người với người trong sản xuất và tái sản xuất xã hội trên cơ sở chiếm hữu nguồn lực của quá trình sản xuất trong một điều kiện lịch sử nhất định, được gọi là:",
+        options: {
+          A: "Chiếm hữu.",
+          B: "Công hữu.",
+          C: "Sở hữu.",
+          D: "Quan hệ quản lý."
+        }
+      },
+      {
+        num: 217,
+        q: "Sở hữu là:",
+        options: {
+          A: "Quan hệ giữa con người với tự nhiên trong quá trình sản xuất và tái sản xuất xã hội trên cơ sở sở hữu nguồn lực của quá trình sản xuất trong điều kiện lịch sử nhất định.",
+          B: "Quan hệ giữa con người với con người trên cơ sở đạo đức tương ứng với quá trình sản xuất hay tái sản xuất.",
+          C: "Quan hệ giữa con người với con người trong quá trình sản xuất và tái sản xuất xã hội trên cơ sở chiếm hữu nguồn lực của quá trình sản xuất và tái sản xuất ấy trong một điều kiện lịch sử nhất định.",
+          D: "Quan hệ giữa con người với công cụ lao động trong một điều kiện lịch sử nhất định."
+        }
+      },
+      {
+        num: 218,
+        q: "Khi đề cập tới sở hữu hàm ý trong đó bao gồm yếu tố nào?",
+        options: {
+          A: "Chủ thể sở hữu.",
+          B: "Đối tượng sở hữu.",
+          C: "Lợi ích từ đối tượng sở hữu.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 219,
+        q: "Sở hữu gồm những nội dung nào?",
+        options: {
+          A: "Kinh tế và quản lý.",
+          B: "Kinh tế và đạo đức.",
+          C: "Kinh tế và pháp lý.",
+          D: "Pháp lý và đạo đức."
+        }
+      },
+      {
+        num: 220,
+        q: "Về nội dung pháp lý, sở hữu là:",
+        options: {
+          A: "Thể hiện những quy định mang tính chất chiếm hữu sức lao động của người lao động làm thuê trong quá trình sản xuất.",
+          B: "Thể hiện những quy định mang tính chất pháp luật về quyền hạn, nghĩa vụ của chủ thể sở hữu.",
+          C: "Thể hiện những quyết định mang tính chất cảm tính về quyền, nghĩa vụ của chủ thể sở hữu.",
+          D: "Thể hiện những quyết định mang tính đạo đức về quyền, nghĩa vụ của chủ thể sở hữu."
+        }
+      },
+      {
+        num: 221,
+        q: "Thể hiện quy định mang tính chất pháp luật về quyền hạn, nghĩa vụ của chủ thể sở hữu là:",
+        options: {
+          A: "Nội dung kinh tế của sở hữu.",
+          B: "Nội dung chính trị của sở hữu.",
+          C: "Nội dung pháp lý của sở hữu.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 222,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, kinh tế nhà nước và kinh tế tập thể là thành phần kinh tế dựa trên chế độ:",
+        options: {
+          A: "Tư hữu về tư liệu sản xuất.",
+          B: "Công hữu về tư liệu sản xuất.",
+          C: "Sở hữu tư nhân.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 223,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, thành phần kinh tế nhà nước giữ vai trò gì?",
+        options: {
+          A: "Thứ yếu.",
+          B: "Động lực quan trọng.",
+          C: "Chủ đạo.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 224,
+        q: "Sở hữu chịu sự quy định trực tiếp của yếu tố nào?",
+        options: {
+          A: "Trình độ người tiêu dùng.",
+          B: "Trình độ chủ thể trung gian.",
+          C: "Trình độ lực lượng sản xuất.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 225,
+        q: "Ở nước ta, nền kinh tế nào có nhiều hình thức sở hữu, nhiều thành phần kinh tế?",
+        options: {
+          A: "Kinh tế phi thị trường.",
+          B: "Kinh tế kế hoạch hóa tập trung.",
+          C: "Kinh tế thị trường định hướng xã hội chủ nghĩa.",
+          D: "Kinh tế tự cung, tự cấp."
+        }
+      },
+      {
+        num: 226,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, thành phần kinh tế nào giữ vai trò chủ đạo?",
+        options: {
+          A: "Kinh tế tập thể.",
+          B: "Kinh tế tư nhân.",
+          C: "Kinh tế nhà nước.",
+          D: "Kinh tế có vốn đầu tư nước ngoài."
+        }
+      },
+      {
+        num: 227,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, thành phần kinh tế tư nhân được xác định là:",
+        options: {
+          A: "Giữ vai trò chủ đạo.",
+          B: "Một động lực quan trọng.",
+          C: "Giữ vai trò quyết định.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 228,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, thành phần kinh tế nào dựa trên chế độ công hữu?",
+        options: {
+          A: "Kinh tế nhà nước và kinh tế tư nhân.",
+          B: "Kinh tế nhà nước và kinh tế tập thể.",
+          C: "Kinh tế tư nhân và kinh tế tập thể.",
+          D: "Kinh tế tập thể và kinh tế có vốn đầu tư nước ngoài."
+        }
+      },
+      {
+        num: 229,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, kinh tế tư nhân là thành phần kinh tế dựa trên chế độ:",
+        options: {
+          A: "Công hữu về tư liệu sản xuất.",
+          B: "Tư hữu về tư liệu sản xuất.",
+          C: "Sở hữu xã hội về tư liệu sản xuất.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 230,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, thành phần kinh tế nào dựa trên chế độ tư hữu về tư liệu sản xuất?",
+        options: {
+          A: "Kinh tế nhà nước.",
+          B: "Kinh tế tư nhân.",
+          C: "Kinh tế tập thể.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 231,
+        q: "Khái niệm nào dùng để chỉ hệ thống quy tắc, luật pháp, bộ máy quản lý và cơ chế vận hành nhằm điều chỉnh hành vi của các chủ thể kinh tế, các hành vi sản xuất kinh doanh, các quan hệ kinh tế?",
+        options: {
+          A: "Kinh tế thị trường định hướng xã hội chủ nghĩa.",
+          B: "Thể chế kinh tế.",
+          C: "Kinh tế thị trường.",
+          D: "Thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
+        }
+      },
+      {
+        num: 232,
+        q: "Đặc trưng của kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là:",
+        options: {
+          A: "Có nhiều hình thức sở hữu, nhiều thành phần kinh tế.",
+          B: "Có một hình thức sở hữu, nhiều thành phần kinh tế.",
+          C: "Có nhiều hình thức sở hữu, một thành phần kinh tế.",
+          D: "Có một hình thức sở hữu, hai thành phần kinh tế."
+        }
+      },
+      {
+        num: 233,
+        q: "Khái niệm nào dùng để chỉ hệ thống đường lối, chủ trương chiến lược,... các loại thị trường hiện đại theo hướng góp phần thúc đẩy dân giàu, nước mạnh, dân chủ, công bằng, văn minh?",
+        options: {
+          A: "Quản lý.",
+          B: "Thể chế.",
+          C: "Kinh tế thị trường.",
+          D: "Thể chế kinh tế thị trường định hướng xã hội chủ nghĩa."
+        }
+      },
+      {
+        num: 234,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, quan hệ nào có vai trò quyết định đến quan hệ phân phối?",
+        options: {
+          A: "Quan hệ tổ chức quản lý.",
+          B: "Quan hệ sở hữu về tư liệu sản xuất.",
+          C: "Quan hệ xã hội, đạo đức.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 235,
+        q: "Vì sao phải hoàn thiện thể chế kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam?",
+        options: {
+          A: "Hệ thống thể chế chưa đồng bộ.",
+          B: "Hệ thống thể chế chưa đầy đủ.",
+          C: "Hệ thống thể chế còn kém hiệu lực, hiệu quả, thiếu các yếu tố thị trường và các loại thị trường.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 236,
+        q: "Điền từ thích hợp vào chỗ trống: “Kinh tế thị trường định hướng xã hội chủ nghĩa là nền kinh tế vận hành theo các... của thị trường, đồng thời góp phần hướng tới từng bước xác lập một xã hội mà ở đó dân giàu, nước mạnh, ..., công bằng, văn minh; có sự điều tiết của Nhà nước do Đảng Cộng sản Việt Nam",
+        options: {
+          A: "Quy luật; dân chủ; lãnh đạo.",
+          B: "Công bằng, dân chủ, quản lý.",
+          C: "Quy tắc, công bằng, dân chủ.",
+          D: "Nguyên tắc, dân chủ, công bằng."
+        }
+      },
+      {
+        num: 237,
+        q: "Thể chế kinh tế thị trường là sản phẩm của chủ thể nào?",
+        options: {
+          A: "Thị trường.",
+          B: "Nhà nước.",
+          C: "Nhân dân.",
+          D: "Doanh nghiệp."
+        }
+      },
+      {
+        num: 238,
+        q: "Hướng tới thực hiện “dân giàu, nước mạnh, dân chủ, công bằng, văn minh là nội dung thể hiện đặc trưng nào của kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam?",
+        options: {
+          A: "Về mục tiêu.",
+          B: "Về quan hệ sở hữu.",
+          C: "Về quan hệ quản lý.",
+          D: "Về quan hệ phân phối."
+        }
+      },
+      {
+        num: 239,
+        q: "Khi đề cập đến sở hữu, hàm ý trong đó không bao gồm yếu tố nào dưới đây?",
+        options: {
+          A: "Tính chất sở hữu.",
+          B: "Chủ thể sở hữu.",
+          C: "Đối tượng sở hữu.",
+          D: "Lợi ích từ đối tượng sở hữu."
+        }
+      },
+      {
+        num: 240,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, thành phần kinh tế nào có vai trò là một động lực quan trọng?",
+        options: {
+          A: "Kinh tế nhà nước.",
+          B: "Kinh tế tập thể.",
+          C: "Kinh tế có vốn đầu tư nước ngoài.",
+          D: "Kinh tế tư nhân."
+        }
+      },
+      {
+        num: 241,
+        q: "Quan hệ giữa các thành phần kinh tế trong nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam:",
+        options: {
+          A: "Mỗi thành phần kinh tế đều là một bộ phận cấu thành của nền kinh tế quốc dân.",
+          B: "Các thành phần kinh tế đều bình đẳng trước pháp luật, cùng tồn tại, phát triển.",
+          C: "Các thành phần kinh tế cùng hợp tác, cạnh tranh lành mạnh.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 242,
+        q: "Chọn đáp án sai về quan hệ giữa các thành phần kinh tế trong nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam:",
+        options: {
+          A: "Các thành phần kinh tế tách biệt, đối lập nhau, không bình đẳng trước pháp luật.",
+          B: "Mỗi thành phần kinh tế đều là một bộ phận cấu thành của nền kinh tế quốc dân.",
+          C: "Các thành phần kinh tế đều bình đẳng trước pháp luật, cùng tồn tại, phát triển.",
+          D: "Các thành phần kinh tế cùng hợp tác, cạnh tranh lành mạnh."
+        }
+      },
+      {
+        num: 243,
+        q: "Vai trò của kinh tế nhà nước trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam là:",
+        options: {
+          A: "Kinh tế nhà nước là lực lực lượng vật chất quyết định sự tăng trưởng và phát triển nhanh, bền vững của nền kinh tế.",
+          B: "Kinh tế nhà nước có nhiệm vụ mở đường, hướng dẫn, hỗ trợ các thành phần kinh tế khác.",
+          C: "Kinh tế nhà nước là công cụ để Nhà nước định hướng điều tiết vĩ mô nền kinh tế đúng định hướng xã hội chủ nghĩa.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 244,
+        q: "Chọn đáp án sai về vai trò của kinh tế nhà nước trong nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam?",
+        options: {
+          A: "Kinh tế nhà nước đứng độc lập, tách rời với toàn bộ nền kinh tế.",
+          B: "Là lực lượng vật chất quyết định sự tăng trưởng và phát triển nhanh, bền vững của nền kinh tế.",
+          C: "Có nhiệm vụ mở đường, hướng dẫn, hỗ trợ các thành phần kinh tế khác.",
+          D: "Là công cụ để Nhà nước định hướng điều tiết vĩ mô nền kinh tế đúng định hướng xã hội chủ nghĩa."
+        }
+      },
+      {
+        num: 245,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa ở Việt Nam, quan hệ sở hữu về tư liệu sản xuất có vai trò như thế nào đối với quan hệ phân phối?",
+        options: {
+          A: "Ảnh hưởng.",
+          B: "Tác động.",
+          C: "Quyết định.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 246,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam, phân phối theo lao động là nguyên tắc cơ bản, áp dụng cho:",
+        options: {
+          A: "Cho tất cả các thành phần kinh tế trong thời kỳ quá độ.",
+          B: "Chỉ cho thành phần kinh tế nhà nước và kinh tế tập thể.",
+          C: "Chỉ cho thành phần kinh tế tập thể và kinh tế tư bản nước ngoài.",
+          D: "Chỉ áp dụng cho thành phần kinh tế dựa trên sở hữu công về tư liệu sản xuất."
+        }
+      },
+      {
+        num: 247,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam, nguyên tắc phân phối nào là cơ bản, áp dụng cho tất cả các thành phần kinh tế?",
+        options: {
+          A: "Nguyên tắc phân phối theo nhu cầu.",
+          B: "Nguyên tắc phân phối theo lao động.",
+          C: "Nguyên tắc phân phối theo đạo đức.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 248,
+        q: "Trong nền kinh tế thị trường định hướng xã hội chủ nghĩa Việt Nam, hình thức phân phối nào phản ánh định hướng xã hội chủ nghĩa?",
+        options: {
+          A: "Theo lao động, hiệu quả sản xuất kinh doanh, phúc lợi xã hội.",
+          B: "Theo nhu cầu của mỗi cá nhân và sở thích của mỗi người.",
+          C: "Theo ước mơ, nguyện vọng của mỗi cá nhân và sở thích của mỗi người.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 249,
+        q: "Vì sao trong thời kỳ quá độ lên chủ nghĩa xã hội ở nước ta tồn tại nhiều hình thức phân phối?",
+        options: {
+          A: "Vì còn nhiều hình thức sở hữu tư liêu sản xuất.",
+          B: "Vì còn nhiều hình thức kinh doanh.",
+          C: "Vì còn nhiều thành phần kinh tế.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 250,
+        q: "Xét về bản chất, lợi ích kinh tế phản ánh điều gì trong quan hệ lợi ích giữa các chủ thể?",
+        options: {
+          A: "Mục đích và động cơ của các chủ thể.",
+          B: "Trình độ và địa vị chính trị của các chủ thể.",
+          C: "Mức độ giàu có hay nghèo khó của các chủ thể.",
+          D: "Quy mô lớn hay bé của các chủ thể."
+        }
+      },
+      {
+        num: 251,
+        q: "Vai trò của lợi ích kinh tế trong quan hệ lợi ích giữa các chủ thể:",
+        options: {
+          A: "Động lực thứ yếu của các chủ thể.",
+          B: "Động lực gián tiếp của các chủ thể.",
+          C: "Động lực trực tiếp của các chủ thể.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 252,
+        q: "Yếu tố nào quyết định phương thức và mức độ thỏa mãn các lợi ích kinh tế của con người trong nền kinh tế thị trường?",
+        options: {
+          A: "Địa vị trong hệ thống quan hệ sản xuất xã hội.",
+          B: "Địa vị trong hệ thống chính trị - xã hội.",
+          C: "Mối quan hệ giữa con người với tự nhiên.",
+          D: "Địa vị trong chính đảng cầm quyền."
+        }
+      },
+      {
+        num: 253,
+        q: "Vai trò của lợi ích kinh tế là:",
+        options: {
+          A: "Lợi ích kinh tế đóng vai trò quyết định thúc đẩy hoạt động của mỗi chủ thể kinh tế.",
+          B: "Lợi ích khác là cơ sở thúc đẩy các lợi ích kinh tế.",
+          C: "Lợi ích kinh tế không phải là động lực mạnh mẽ để phát triển xã hội.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 254,
+        q: "Để góp phần tạo động lực cho sự phát triển kinh tế ở Việt Nam hiện nay, Đảng và Nhà nước xác định phải tôn trọng lợi ích kinh tế nào?",
+        options: {
+          A: "Lợi ích của nhóm.",
+          B: "Lợi ích của Nhà nước.",
+          C: "Lợi ích cá nhân chính đáng.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 255,
+        q: "Trong quan hệ lợi ích kinh tế, sự thống nhất giữa doanh nghiệp với người lao động được thể hiện như thế nào?",
+        options: {
+          A: "Lợi ích của người lao động càng được thực hiện tốt thì người lao động càng tích cực làm việc, trách nhiệm với doanh nghiệp càng cao.",
+          B: "Lợi ích của người lao động càng được thực hiện tốt thì người lao động tích cực cải tiến kỹ thuật, doanh nghiệp thu được nhiều lợi nhuận.",
+          C: "Doanh nghiệp hoạt động hiệu quả, lợi nhuận tăng càng được đảm bảo thì thu nhập của người lao động ổn định và được nâng cao.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 256,
+        q: "Trong giai đoạn nào ở Việt Nam lợi ích cá nhân không được chú ý đúng mức, làm mất động lực phát triển kinh tế?",
+        options: {
+          A: "Giai đoạn trước đổi mới năm 1986.",
+          B: "Giai đoạn quá độ lên chủ nghĩa tư bản.",
+          C: "Giai đoạn đổi mới.",
+          D: "Giai đoạn mở cửa hội nhập quốc tế."
+        }
+      },
+      {
+        num: 257,
+        q: "Mô hình kinh tế nào ở Việt Nam các lợi ích kinh tế được chú ý đúng mức, tạo động lực phát triển kinh tế?",
+        options: {
+          A: "Kinh tế kế hoạch hóa tập trung.",
+          B: "Kinh tế thị trường định hướng xã hội chủ nghĩa.",
+          C: "Kinh tế tự cung tự cấp.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 258,
+        q: "Nếu quan hệ lợi ích kinh tế giữa các chủ thể là mâu thuẫn, khi lợi ích của người tiêu dùng và xã hội bị tổn hại thì lợi nhuận của doanh nghiệp biến đổi theo hướng nào?",
+        options: {
+          A: "Tăng lên.",
+          B: "Giảm xuống.",
+          C: "Không tăng không giảm.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 259,
+        q: "Quan hệ lợi ích kinh tế giữa người lao động và chủ doanh nghiệp mâu thuẫn với nhau, nếu kết quả sản xuất kinh doanh là không đổi, thì lợi ích của họ biến đổi như thế nào?",
+        options: {
+          A: "Lợi nhuận của doanh nghiệp tăng lên, tiền lương của người lao động giảm xuống.",
+          B: "Lợi nhuận của doanh nghiệp tăng lên, tiền lương của người lao động tăng lên.",
+          C: "Lợi nhuận của doanh nghiệp và tiền lương của người lao động giảm xuống không tăng không giảm.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 260,
+        q: "Lợi ích kinh tế nào là cơ sở, nền tảng của các lợi ích khác?",
+        options: {
+          A: "Lợi ích doanh nghiệp.",
+          B: "Lợi ích nhóm.",
+          C: "Lợi ích cá nhân.",
+          D: "Lợi ích xã hội."
+        }
+      },
+      {
+        num: 261,
+        q: "Trong nền kinh tế thị trường, lợi ích kinh tế của các chủ thể gia tăng khi nào?",
+        options: {
+          A: "Địa vị của chủ thể càng cao trong hệ thống quan hệ sản xuất xã hội.",
+          B: "Hội nhập kinh tế quốc tế ngày càng sâu rộng.",
+          C: "Trình độ phát triển của lực lượng sản xuất càng cao.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 262,
+        q: "Lợi ích kinh tế của người lao động nhận được khi tham gia quan hệ lợi ích với người sử dụng lao động là gì?",
+        options: {
+          A: "Tiền lương.",
+          B: "Tiền thưởng.",
+          C: "Các phụ cấp khác.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 263,
+        q: "Lợi ích kinh tế của người sử dụng lao động hướng tới khi tham gia quan hệ lợi ích với người lao động là gì?",
+        options: {
+          A: "Tiền lương.",
+          B: "Tiền thưởng.",
+          C: "Lợi nhuận.",
+          D: "Các phụ cấp khác."
+        }
+      },
+      {
+        num: 264,
+        q: "Trong quan hệ lợi ích, nếu người lao động tích cực làm việc thì lợi ích của người sử dụng lao động sẽ biến đổi như thế nào?",
+        options: {
+          A: "Lợi nhuận tăng.",
+          B: "Tiền lương tăng.",
+          C: "Tiền thuế tăng.",
+          D: "Lợi nhuận giảm."
+        }
+      },
+      {
+        num: 265,
+        q: "Trong quan hệ lợi ích kinh tế, phương thức cơ bản để thực hiện lợi ích kinh tế là?",
+        options: {
+          A: "Theo chính sách của nhà nước.",
+          B: "Theo nguyên tắc thị trường.",
+          C: "Theo vai trò của các tổ chức xã hội.",
+          D: "Tất cả đều đúng."
+        }
+      },
+      {
+        num: 266,
+        q: "Trong nền kinh tế thị trường, nhà nước can thiệp vào các quan hệ lợi ích kinh tế bằng các công cụ giáo dục, pháp luật, hành chính, kinh tế nhằm mục đích gì?",
+        options: {
+          A: "Gia tăng xung đột lợi ích kinh tế.",
+          B: "Thu được nhiều thuế.",
+          C: "Hài hòa các lợi ích kinh tế.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 267,
+        q: "Trong nền kinh tế thị trường, trước hết Nhà nước cần làm gì để tạo lập môi trường thuận lợi cho các hoạt động kinh tế?",
+        options: {
+          A: "Giữ vững ổn định về chính trị.",
+          B: "Có chính sách phân phối thu nhập công bằng, hợp lý.",
+          C: "Xây dựng được môi trường pháp luật thông thoáng, bảo vệ được lợi ích chính đáng.",
+          D: "Tạo lập môi trường văn hóa phù hợp với yêu cầu phát triển kinh tế thị trường."
+        }
+      },
+      {
+        num: 268,
+        q: "Trong nền kinh tế thị trường, để điều hòa lợi ích giữa cá nhân - doanh nghiệp - xã hội, nhà nước cần làm gì?",
+        options: {
+          A: "Có chính sách phân phối thu nhập công bằng, hợp lý.",
+          B: "Xây dựng được môi trường pháp luật thông thoáng, bảo vệ được lợi ích chính đáng.",
+          C: "Giữ vững ổn định về chính trị.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 269,
+        q: "Khái niệm dùng để chỉ những bước phát triển nhảy vọt về chất, trình độ của tư liệu lao động trên cơ sở những phát minh về kỹ thuật, công nghệ trong quá trình phát triển của nhân loại nhờ áp dụng một cách phổ biến tính năng mới trong kỹ thuật - công nghệ vào đời sống xã hội?",
+        options: {
+          A: "Cách mạng nông nghiệp.",
+          B: "Kinh tế thị trường.",
+          C: "Kinh tế tri thức.",
+          D: "Cách mạng công nghiệp."
+        }
+      },
+      {
+        num: 270,
+        q: "Cách mạng công nghiệp lần thứ nhất khởi phát từ quốc gia nào?",
+        options: {
+          A: "Anh.",
+          B: "Đức.",
+          C: "Pháp.",
+          D: "Mỹ."
+        }
+      },
+      {
+        num: 271,
+        q: "Cách mạng công nghiệp lần thứ nhất diễn ra vào thời gian nào?",
+        options: {
+          A: "Từ nửa cuối thế kỷ XIX đến đầu thế kỷ XX.",
+          B: "Từ giữa thế kỷ XVIII đến giữa thế kỷ XIX.",
+          C: "Thập niên 60 của thế kỷ XX.",
+          D: "Thập niên 60 của thế kỷ XXI."
+        }
+      },
+      {
+        num: 272,
+        q: "Đặc trưng cơ bản của cuộc Cách mạng công nghiệp lần thứ nhất là:",
+        options: {
+          A: "Sử dụng năng lượng nước và hơi nước để cơ khí hoá sản xuất.",
+          B: "Sử dụng năng lượng điện.",
+          C: "Sử dụng công nghệ thông tin.",
+          D: "Liên kết thế giới thực để thực hiện công việc thông minh và hiệu quả."
+        }
+      },
+      {
+        num: 273,
+        q: "Cách mạng công nghiệp lần thứ nhất đã dẫn đến sự thay đổi lớn trong lĩnh vực nào?",
+        options: {
+          A: "Giao thông vận tải.",
+          B: "Thông tin liên lạc.",
+          C: "Thương mại điện tử.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 274,
+        q: "Cách mạng công nghiệp lần thứ hai diễn ra vào thời gian nào?",
+        options: {
+          A: "Từ giữa thế kỷ XVIII đến giữa thế kỷ XIX.",
+          B: "Từ nửa cuối thế kỷ XIX đến đầu thế kỷ XX.",
+          C: "Thập niên 80 của thế kỷ XVIII.",
+          D: "Thập niên 80 của thế kỷ XVII."
+        }
+      },
+      {
+        num: 275,
+        q: "Đặc trưng cơ bản của cuộc Cách mạng công nghiệp lần thứ hai là:",
+        options: {
+          A: "Sử dụng công nghệ thông tin và máy tính để tự động hoá sản xuất.",
+          B: "Sử dụng năng lượng điện và động cơ điện để tạo ra dây chuyền sản xuất hàng loạt.",
+          C: "Sự kết hợp của Internet và các công nghệ kỹ thuật số.",
+          D: "Sự tự động hoá hoàn toàn trong quy trình sản xuất."
+        }
+      },
+      {
+        num: 276,
+        q: "Cách mạng công nghiệp đã tác động mạnh mẽ đến quá trình điều chỉnh cấu trúc và vai trò của nhân tố nào trong lực lượng sản xuất xã hội?",
+        options: {
+          A: "Tạo điều kiện để phát triển nguồn nhân lực.",
+          B: "Sự phát triển về đối tượng lao động.",
+          C: "Sự phát triển về tư liệu lao động.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 277,
+        q: "Dưới tác động của cách mạng công nghiệp, nhân tố nào trong lực lượng sản xuất đưa sản xuất của con người vượt qua những giới hạn về tài nguyên thiên nhiên?",
+        options: {
+          A: "Đối tượng lao động.",
+          B: "Nguồn nhân lực.",
+          C: "Tư liệu lao động.",
+          D: "Phương tiện lao động."
+        }
+      },
+      {
+        num: 278,
+        q: "Cách mạng công nghiệp lần thứ hai đã dẫn đến sự thay đổi lớn trong lĩnh vực nào?",
+        options: {
+          A: "Thương mại điện tử.",
+          B: "Giao thông vận tải và thông tin liên lạc.",
+          C: "Dịch vụ.",
+          D: "Bao gồm tất cả các đáp án."
+        }
+      },
+      {
+        num: 279,
+        q: "Cách mạng công nghiệp lần thứ ba diễn ra vào thời gian nào?",
+        options: {
+          A: "Từ thập niên 60 của thế kỷ XVIII đến cuối thế kỷ XIX.",
+          B: "Từ thập niên 60 của thế kỷ XX đến cuối thế kỷ XX.",
+          C: "Thập niên 80 của thế kỷ XVII.",
+          D: "Thập niên 80 của thế kỷ XVI."
+        }
+      },
+      {
+        num: 280,
+        q: "Đặc trưng cơ bản của cuộc Cách mạng công nghiệp lần thứ ba là:",
+        options: {
+          A: "Sử dụng năng lượng điện và động cơ điện để tạo ra dây chuyền sản xuất hàng loạt.",
+          B: "Liên kết giữa thế giới thực và ảo để thực hiện công việc thông minh và hiệu quả nhất.",
+          C: "Sử dụng công nghệ thông tin và máy tính để tự động hoá sản xuất.",
+          D: "Sử dụng năng lượng nước và hơi nước để cơ khí hoá sản xuất."
+        }
+      },
+      {
+        num: 281,
+        q: "Thuật ngữ “Cách mạng công nghiệp lần thứ tư được đề cập lần đầu tiên ở sự kiện nào?",
+        options: {
+          A: "Hội chợ triển lãm Thiết bị điện tử tiêu dùng tại Hoa Kỳ.",
+          B: "Tuần Công nghệ London tại Anh.",
+          C: "Hội chợ triển lãm công nghệ Hannover tại Đức.",
+          D: "Tuần Công nghệ GITEX tại Các Tiểu vương quốc Ả Rập Thống nhất."
+        }
+      },
+      {
+        num: 282,
+        q: "Đặc trưng của cuộc Cách mạng công nghiệp lần thứ tư là:",
+        options: {
+          A: "Sử dụng năng lượng điện và động cơ điện để tạo ra dây chuyền sản xuất hàng loạt.",
+          B: "Sử dụng năng lượng nước và hơi nước để cơ khí hoá sản xuất.",
+          C: "Liên kết giữa thế giới thực và ảo để thực hiện công việc thông minh và hiệu quả nhất.",
+          D: "Sử dụng công nghệ thông tin và máy tính để tự động hoá sản xuất."
+        }
+      },
+      {
+        num: 283,
+        q: "Trong hệ thống cơ cấu kinh tế của Việt Nam hiện nay, cơ cấu nào giữ vị trí quan trọng nhất?",
+        options: {
+          A: "Cơ cấu các vùng kinh tế.",
+          B: "Cơ cấu các thành phần kinh tế.",
+          C: "Cơ cấu vốn đầu tư.",
+          D: "Cơ cấu các ngành kinh tế."
+        }
+      },
+      {
+        num: 284,
+        q: "Vai trò của cách mạng công nghiệp đối với sự phát triển xã hội là:",
+        options: {
+          A: "Thúc đẩy sự phát triển lực lượng sản xuất.",
+          B: "Thúc đẩy hoàn thiện quan hệ sản xuất.",
+          C: "Thúc đẩy đổi mới phương thức quản trị phát triển.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 285,
+        q: "Dưới tác động của cách mạng công nghiệp, nhân tố nào trong lực lượng sản xuất xã hội thay đổi theo hướng từ lao động thủ công sang lao động bằng máy móc?",
+        options: {
+          A: "Quan hệ sở hữu về tư liệu sản xuất.",
+          B: "Quan hệ phân phối sản phẩm.",
+          C: "Tư liệu lao động.",
+          D: "Quan hệ tổ chức sản xuất."
+        }
+      },
+      {
+        num: 286,
+        q: "Cuộc cách mạng công nghiệp lần thứ mấy dẫn đến phương thức quản trị, điều hành của nhà nước theo mô hình \"chính phủ điện tử\", \"đô thị thông minh\"?",
+        options: {
+          A: "Cách mạng công nghiệp lần thứ hai.",
+          B: "Cách mạng công nghiệp lần thứ nhất.",
+          C: "Tất cả các đáp án đều đúng.",
+          D: "Cách mạng công nghiệp lần thứ tư."
+        }
+      },
+      {
+        num: 287,
+        q: "Khái niệm nào dùng để chỉ \"quá trình chuyển đổi nền sản xuất xã hội từ dựa trên lao động thủ công là chính sang nền sản xuất xã hội dựa chủ yếu trên lao động bằng máy móc nhằm tạo ra năng suất lao động xã hội cao\"?",
+        options: {
+          A: "Sản xuất hàng hoá.",
+          B: "Kinh tế thị trường.",
+          C: "Hội nhập quốc tế.",
+          D: "Công nghiệp hoá."
+        }
+      },
+      {
+        num: 288,
+        q: "Thời gian diễn ra quá trình công nghiệp hoá của các nước tư bản cổ điển là:",
+        options: {
+          A: "Trung bình 30 đến 50 năm.",
+          B: "Trung bình 20 đến 40 năm.",
+          C: "Trung bình 10 đến 20 năm.",
+          D: "Trung bình 60 đến 80 năm."
+        }
+      },
+      {
+        num: 289,
+        q: "Mô hình công nghiệp hoá nào ưu tiên phát triển công nghiệp nặng, nhà nước quản lý bằng mệnh lệnh và kế hoạch hoá tập trung?",
+        options: {
+          A: "Mô hình công nghiệp hoá cổ điển.",
+          B: "Mô hình công nghiệp hoá của Nhật Bản.",
+          C: "Mô hình công nghiệp hoá của các nước công nghiệp mới (NICs).",
+          D: "Mô hình công nghiệp hoá kiểu Liên Xô."
+        }
+      },
+      {
+        num: 290,
+        q: "Con đường công nghiệp hoá theo mô hình của Liên Xô thường ưu tiên phát triển ngành nào?",
+        options: {
+          A: "Dịch vụ.",
+          B: "Công nghiệp nặng.",
+          C: "Nông nghiệp.",
+          D: "Công nghiệp nhẹ."
+        }
+      },
+      {
+        num: 291,
+        q: "Mô hình công nghiệp hoá của Nhật Bản và các nước công nghiệp mới (NICs) mất bao nhiêu năm để thực hiện thành công công nghiệp hoá, hiện đại hoá?",
+        options: {
+          A: "Trung bình 50 đến 60 năm.",
+          B: "Trung bình 20 đến 30 năm.",
+          C: "Trung bình 80 đến 90 năm.",
+          D: "Trung bình 100 đến 120 năm."
+        }
+      },
+      {
+        num: 292,
+        q: "Khái niệm nào dùng để chỉ “quá trình chuyển đổi căn bản, toàn diện các hoạt động sản xuất kinh doanh, dịch vụ và quản lý kinh tế - xã hội, từ sử dụng sức lao động thủ công là chính sang sử dụng một cách phổ biến sức lao động với công nghệ, phương tiện, phương pháp tiên tiến hiện đại, dựa trên sự phát triển của công nghiệp và tiến bộ khoa học - công nghệ, nhằm tạo ra năng suất lao động xã hội cao”?",
+        options: {
+          A: "Kinh tế thị trường.",
+          B: "Hội nhập kinh tế quốc tế.",
+          C: "Công nghiệp hoá, hiện đại hoá.",
+          D: " Toàn cầu hoá kinh tế."
+        }
+      },
+      {
+        num: 293,
+        q: "Một trong những đặc điểm của công nghiệp hoá, hiện đại hoá ở Việt Nam là:",
+        options: {
+          A: "Công nghiệp hoá, hiện đại hoá tách rời với phát triển kinh tế tri thức.",
+          B: "Công nghiệp hoá, hiện đại hoá không gắn liền với dân chủ, công bằng.",
+          C: "Theo định hướng xã hội chủ nghĩa, mục tiêu “dân giàu, nước mạnh, dân chủ, công bằng, văn minh\".",
+          D: "Công nghiệp hoá, hiện đại hoá tách rời với văn minh nhân loại."
+        }
+      },
+      {
+        num: 294,
+        q: "Nội dung nào không phải là đặc điểm của công nghiệp hoá, hiện đại hoá ở Việt Nam?",
+        options: {
+          A: "Công nghiệp hoá, hiện đại hoá gắn với phát triển kinh tế tri thức.",
+          B: "Công nghiệp hoá, hiện đại hoá trong điều kiện kinh tế thị trường định hướng xã hội chủ nghĩa.",
+          C: "Công nghiệp hoá, hiện đại hoá tách rời với phát triển kinh tế tri thức.",
+          D: "Công nghiệp hoá, hiện đại hoá trong bối cảnh toàn cầu hoá kinh tế và Việt Nam đang tích cực, chủ động hội nhập kinh tế quốc tế."
+        }
+      },
+      {
+        num: 295,
+        q: "Một trong những nhiệm vụ để chuyển đổi nền sản xuất - xã hội lạc hậu sang nền sản xuất - xã hội hiện đại trong quá trình công nghiệp hoá, hiện đại hoá ở Việt Nam là:",
+        options: {
+          A: "Chuyển dịch cơ cấu kinh tế theo hướng hiện đại, hợp lý và hiệu quả.",
+          B: "Hoàn thiện quan hệ sản xuất vượt trước lực lượng sản xuất.",
+          C: "Đẩy mạnh ứng dụng khoa học công nghệ tách rời với phát triển kinh tế tri thức.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 296,
+        q: "Khái niệm nào dùng để chỉ mối quan hệ tỷ lệ giữa các ngành, các vùng và các thành phần kinh tế trong một quốc gia?",
+        options: {
+          A: "Cơ cấu kinh tế.",
+          B: "Cơ cấu vốn đầu tư.",
+          C: "Tăng trưởng kinh tế.",
+          D: "Phân phối thu nhập."
+        }
+      },
+      {
+        num: 297,
+        q: "Cơ cấu kinh tế là gì?",
+        options: {
+          A: "Mối quan hệ tỷ lệ giữa các ngành, các vùng, các thành phần kinh tế trong một quốc gia.",
+          B: "Tổ chức các hoạt động sản xuất và tiêu thụ sản phẩm của các công ty.",
+          C: "Phân phối thu nhập trong một nền kinh tế.",
+          D: "Là tổng thể các ngành kinh tế và cơ cấu vốn đầu tư."
+        }
+      },
+      {
+        num: 298,
+        q: "Cơ cấu kinh tế hợp lý, hiện đại, hiệu quả của Việt Nam phải đáp ứng được yêu cầu nào?",
+        options: {
+          A: "Khai thác, phân bổ và phát huy hiệu quả các nguồn lực trong nước.",
+          B: "Ứng dụng những thành tựu khoa học - công nghệ mới, hiện đại.",
+          C: "Phù hợp với xu thế phát triển của nền kinh tế, hội nhập quốc tế.",
+          D: "Bao gồm các đáp án."
+        }
+      },
+      {
+        num: 299,
+        q: "Một trong những nhiệm vụ để chuyển đổi nền sản xuất - xã hội lạc hậu sang nền sản xuất - xã hội hiện đại trong quá trình công nghiệp hoá, hiện đại hoá ở Việt Nam là:",
+        options: {
+          A: "Hoàn thiện quan hệ sản xuất vượt trước lực lượng sản xuất.",
+          B: "Đẩy mạnh ứng dụng khoa học công nghệ tách rời với phát triển kinh tế tri thức.",
+          C: "Sẵn sàng thích ứng với tác động của bối cảnh cuộc Cách mạng công nghiệp lần thứ tư.",
+          D: "Tất cả các đáp án đều đúng."
+        }
+      },
+      {
+        num: 300,
+        q: "Quá trình một quốc gia thực hiện gắn kết nền kinh tế của mình với nền kinh tế thế giới dựa trên sự chia sẻ lợi ích, đồng thời tuân thủ các chuẩn mực quốc tế chung được gọi là:",
+        options: {
+          A: "Hội nhập.",
+          B: "Hội nhập kinh tế quốc tế.",
+          C: "Công nghiệp hóa, hiện đại hóa.",
+          D: "Kinh tế thị trường."
+        }
+      }
+    ];
+
+    // Built-in answer key (original option letter A/B/C/D) for Questions 160 - 300
+    const ANSWER_KEY = {
+      160: "C", 161: "C", 162: "A", 163: "A", 164: "C", 165: "A", 166: "B", 167: "D", 168: "B", 169: "B",
+      170: "C", 171: "D", 172: "C", 173: "C", 174: "D", 175: "C", 176: "B", 177: "D", 178: "D", 179: "C",
+      180: "C", 181: "B", 182: "C", 183: "D", 184: "A", 185: "A", 186: "A", 187: "A", 188: "B", 189: "A",
+      190: "A", 191: "A", 192: "A", 193: "A", 194: "A", 195: "A", 196: "D", 197: "B", 198: "A", 199: "A",
+      200: "B", 201: "A", 202: "C", 203: "A", 204: "C", 205: "A", 206: "D", 207: "D", 208: "B", 209: "D",
+      210: "D", 211: "D", 212: "D", 213: "C", 214: "D", 215: "B", 216: "C", 217: "C", 218: "D", 219: "C",
+      220: "B", 221: "C", 222: "B", 223: "C", 224: "C", 225: "C", 226: "C", 227: "B", 228: "B", 229: "B",
+      230: "B", 231: "B", 232: "A", 233: "D", 234: "B", 235: "D", 236: "A", 237: "B", 238: "A", 239: "A",
+      240: "D", 241: "D", 242: "A", 243: "D", 244: "A", 245: "C", 246: "A", 247: "B", 248: "A", 249: "A",
+      250: "A", 251: "C", 252: "A", 253: "A", 254: "C", 255: "D", 256: "A", 257: "B", 258: "B", 259: "A",
+      260: "C", 261: "D", 262: "D", 263: "C", 264: "A", 265: "B", 266: "C", 267: "C", 268: "D", 269: "D",
+      270: "A", 271: "B", 272: "A", 273: "A", 274: "B", 275: "B", 276: "D", 277: "A", 278: "B", 279: "B",
+      280: "C", 281: "C", 282: "C", 283: "D", 284: "D", 285: "C", 286: "D", 287: "D", 288: "A", 289: "D",
+      290: "B", 291: "B", 292: "C", 293: "C", 294: "C", 295: "A", 296: "A", 297: "A", 298: "D", 299: "C",
+      300: "B"
+    };
+
+    // LocalStorage keys
+    const STORAGE_KEYS = {
+      THEME: "ktct_160_300_theme_v1",
+      STUDY_DATA: "ktct_160_300_study_data_v1",
+      FONT_SIZE: "ktct_160_300_font_v1"
+    };
+
+    // Persistent study metadata per question number (mastered, note)
+    function loadStudyMeta() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.STUDY_DATA);
+        const parsed = raw ? JSON.parse(raw) : {};
+        return parsed && typeof parsed === "object" ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveStudyMeta() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.STUDY_DATA, JSON.stringify(studyMeta));
+      } catch (e) {}
+      updateSavedStatsBadge();
+    }
+
+    function updateSavedStatsBadge() {
+      const count = Object.values(studyMeta).filter(
+        (item) => item && (item.mastered || (item.note && item.note.trim().length > 0))
+      ).length;
+      if (els.savedStatsText) {
+        els.savedStatsText.textContent = `${count} / ${ALL_QUESTIONS.length} câu`;
+      }
+    }
+
+    function showToast(message, type = "info") {
+      if (!els.toastContainer) return;
+      const toast = document.createElement("div");
+      const colorCls =
+        type === "warn"
+          ? "bg-amber-900/95 text-amber-50 border-amber-700"
+          : "bg-slate-900/95 dark:bg-slate-800/95 text-white border-slate-700";
+      toast.className = `px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-medium shadow-lg transition-all duration-200 pointer-events-auto ${colorCls}`;
+      toast.textContent = message;
+      els.toastContainer.appendChild(toast);
+
+      setTimeout(() => {
+        toast.classList.add("opacity-0", "translate-y-1");
+        setTimeout(() => toast.remove(), 220);
+      }, 2600);
+    }
+
+    function applyTheme(isDark) {
+      document.documentElement.classList.toggle("dark", isDark);
+      if (els.sunIcon && els.moonIcon) {
+        els.sunIcon.classList.toggle("hidden", !isDark);
+        els.moonIcon.classList.toggle("hidden", isDark);
+      }
+      try {
+        localStorage.setItem(STORAGE_KEYS.THEME, isDark ? "dark" : "light");
+      } catch (e) {}
+    }
+
+    function initTheme() {
+      let isDark = false;
+      try {
+        const saved = localStorage.getItem(STORAGE_KEYS.THEME);
+        if (saved === "dark") {
+          isDark = true;
+        } else if (saved === "light") {
+          isDark = false;
+        } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+          isDark = true;
+        }
+      } catch (e) {}
+      applyTheme(isDark);
+    }
+
+    function updateFontBtnTitle() {
+      if (els.fontSizeBtn) {
+        els.fontSizeBtn.title = `Đổi cỡ chữ câu hỏi (Hiện tại: ${FONT_SCALES[state.fontScaleIndex].label})`;
+      }
+    }
+
+    function initFontScale() {
+      try {
+        const saved = parseInt(localStorage.getItem(STORAGE_KEYS.FONT_SIZE) || "1", 10);
+        if (!Number.isNaN(saved) && saved >= 0 && saved < FONT_SCALES.length) {
+          state.fontScaleIndex = saved;
+        }
+      } catch (e) {}
+      updateFontBtnTitle();
+    }
+
+    function shuffleArray(arr) {
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function getRecommendedMinutes(count) {
+      return Math.max(1, Math.round(count * 1.2));
+    }
+
+    function syncSetupUI() {
+      els.countModeBtns.forEach((btn) => {
+        const raw = btn.dataset.count;
+        const val = raw === "all" ? "all" : parseInt(raw, 10);
+        const active = val === state.selectedCountMode;
+        btn.className = active
+          ? "count-mode-btn text-left p-4 rounded-xl border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 transition-all cursor-pointer"
+          : "count-mode-btn text-left p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 transition-all cursor-pointer";
+      });
+
+      const effectiveCount =
+        state.selectedCountMode === "all"
+          ? ALL_QUESTIONS.length
+          : Math.min(state.selectedCountMode, ALL_QUESTIONS.length);
+      state.customMinutes = getRecommendedMinutes(effectiveCount);
+      if (els.customMinutesInput) {
+        els.customMinutesInput.value = String(state.customMinutes);
+      }
+
+      if (state.timerEnabled) {
+        els.timerOnCard.className =
+          "flex items-start gap-3 p-4 rounded-xl border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 cursor-pointer transition-all";
+        els.timerOffCard.className =
+          "flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 cursor-pointer transition-all";
+        els.customMinutesRow.classList.remove("hidden");
+      } else {
+        els.timerOffCard.className =
+          "flex items-start gap-3 p-4 rounded-xl border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 cursor-pointer transition-all";
+        els.timerOnCard.className =
+          "flex items-start gap-3 p-4 rounded-xl border border-slate-200 dark:border-slate-800 hover:border-teal-500/60 bg-white dark:bg-slate-900/60 cursor-pointer transition-all";
+        els.customMinutesRow.classList.add("hidden");
+      }
+
+      els.viewModeBtns.forEach((btn) => {
+        const active = btn.dataset.view === state.defaultViewMode;
+        btn.className = active
+          ? "view-mode-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border-2 border-teal-600 bg-teal-50/70 dark:bg-teal-950/40 dark:border-teal-500 text-teal-900 dark:text-teal-200 transition-all"
+          : "view-mode-btn py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 hover:border-teal-500/60 transition-all";
+      });
+    }
+
+    function syncViewToggleButtons() {
+      const isSingle = state.activeViewMode === "single";
+      els.sessionSingleViewBtn.className = isSingle
+        ? "px-2.5 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-teal-800 dark:text-teal-300 shadow-2xs transition-all"
+        : "px-2.5 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all";
+      els.sessionAllViewBtn.className = !isSingle
+        ? "px-2.5 py-1 rounded-lg text-xs font-semibold bg-white dark:bg-slate-900 text-teal-800 dark:text-teal-300 shadow-2xs transition-all"
+        : "px-2.5 py-1 rounded-lg text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white transition-all";
+    }
+
+    function buildSessionQuestions() {
+      let pool = ALL_QUESTIONS.slice();
+      if (state.shuffleQuestions) {
+        pool = shuffleArray(pool);
+      }
+      if (state.selectedCountMode !== "all") {
+        pool = pool.slice(0, Math.min(state.selectedCountMode, pool.length));
+      }
+
+      const displayLetters = ["A", "B", "C", "D"];
+      return pool.map((qItem) => {
+        let entries = Object.entries(qItem.options).map(([origKey, text]) => ({
+          origKey,
+          text
+        }));
+        if (state.shuffleOptions) {
+          entries = shuffleArray(entries);
+        }
+        const renderedOptions = entries.map((entry, idx) => ({
+          displayKey: displayLetters[idx] || entry.origKey,
+          origKey: entry.origKey,
+          text: entry.text
+        }));
+        return {
+          ...qItem,
+          renderedOptions
+        };
+      });
+    }
+
+    function formatClock(totalSec) {
+      const safe = Math.max(0, Math.floor(totalSec));
+      const mins = Math.floor(safe / 60);
+      const secs = safe % 60;
+      return `${String(mins).padStart(2, "0")}:${String(secs).padStart(2, "0")}`;
+    }
+
+    function renderTimerDisplay() {
+      if (!els.timerDisplay || !els.quickToggleTimerBtn) return;
+      if (!state.timerEnabled) {
+        els.timerDisplay.textContent = `Đã dùng ${formatClock(state.elapsedSeconds)}`;
+        els.quickToggleTimerBtn.textContent = "Bật giờ";
+        return;
+      }
+      els.timerDisplay.textContent = formatClock(state.remainingSeconds);
+      els.quickToggleTimerBtn.textContent = "Tắt giờ";
+    }
+
+    function stopTimer() {
+      if (state.timerInterval) {
+        clearInterval(state.timerInterval);
+        state.timerInterval = null;
+      }
+    }
+
+    function startTimerLoop() {
+      stopTimer();
+      renderTimerDisplay();
+      state.timerInterval = setInterval(() => {
+        if (state.isSubmitted) {
+          stopTimer();
+          return;
+        }
+        state.elapsedSeconds += 1;
+        if (state.timerEnabled) {
+          if (state.remainingSeconds > 0) {
+            state.remainingSeconds -= 1;
+          }
+          renderTimerDisplay();
+          if (state.remainingSeconds <= 0) {
+            showToast("Đã hết thời gian làm bài! Hệ thống tự động nộp bài.", "warn");
+            openSummaryScreen();
+          }
+        } else {
+          renderTimerDisplay();
+        }
+      }, 1000);
+    }
+
+    let studyMeta = loadStudyMeta();
+
+    // Application state
+    const state = {
+      selectedCountMode: 20, // 20, 30, 50, 'all'
+      timerEnabled: true,
+      customMinutes: 24,
+      shuffleQuestions: true,
+      shuffleOptions: false,
+      instantFeedback: false,
+      defaultViewMode: "single", // 'single' | 'all'
+      activeViewMode: "single",
+      reviewFilter: "all", // 'all' | 'wrong_or_blank' | 'correct'
+      isSubmitted: false,
+      fontScaleIndex: 1, // 0: compact, 1: normal, 2: large
+      sessionQuestions: [], // array of prepared session question objects
+      currentIndex: 0,
+      userSelections: {}, // { [qNum]: originalOptionKey ('A'|'B'|'C'|'D') }
+      flaggedQuestions: {}, // { [qNum]: boolean }
+      remainingSeconds: 0,
+      elapsedSeconds: 0,
+      timerInterval: null
+    };
+
+    // Font size classes map
+    const FONT_SCALES = [
+      { label: "Nhỏ", qClass: "text-base sm:text-lg", optClass: "text-xs sm:text-sm" },
+      { label: "Vừa", qClass: "text-lg sm:text-xl", optClass: "text-sm sm:text-base" },
+      { label: "Lớn", qClass: "text-xl sm:text-2xl", optClass: "text-base sm:text-lg" }
+    ];
+
+    // DOM elements
+    const els = {
+      setupScreen: document.getElementById("setupScreen"),
+      quizScreen: document.getElementById("quizScreen"),
+      summaryScreen: document.getElementById("summaryScreen"),
+      brandHomeBtn: document.getElementById("brandHomeBtn"),
+      themeToggleBtn: document.getElementById("themeToggleBtn"),
+      sunIcon: document.getElementById("sunIcon"),
+      moonIcon: document.getElementById("moonIcon"),
+      fontSizeBtn: document.getElementById("fontSizeBtn"),
+      toastContainer: document.getElementById("toastContainer"),
+      savedStatsText: document.getElementById("savedStatsText"),
+      resetSavedDataBtn: document.getElementById("resetSavedDataBtn"),
+      countModeBtns: document.querySelectorAll(".count-mode-btn"),
+      timerRadios: document.querySelectorAll('input[name="timerEnabled"]'),
+      timerOnCard: document.getElementById("timerOnCard"),
+      timerOffCard: document.getElementById("timerOffCard"),
+      customMinutesRow: document.getElementById("customMinutesRow"),
+      customMinutesInput: document.getElementById("customMinutesInput"),
+      shuffleQuestionsToggle: document.getElementById("shuffleQuestionsToggle"),
+      shuffleOptionsToggle: document.getElementById("shuffleOptionsToggle"),
+      instantFeedbackToggle: document.getElementById("instantFeedbackToggle"),
+      viewModeBtns: document.querySelectorAll(".view-mode-btn"),
+      startQuizBtn: document.getElementById("startQuizBtn"),
+      headerTimerBox: document.getElementById("headerTimerBox"),
+      timerDisplay: document.getElementById("timerDisplay"),
+      quickToggleTimerBtn: document.getElementById("quickToggleTimerBtn"),
+      backToSetupBtn: document.getElementById("backToSetupBtn"),
+      answeredCounter: document.getElementById("answeredCounter"),
+      totalSessionCounter: document.getElementById("totalSessionCounter"),
+      flaggedCounter: document.getElementById("flaggedCounter"),
+      masteredCounter: document.getElementById("masteredCounter"),
+      sessionSingleViewBtn: document.getElementById("sessionSingleViewBtn"),
+      sessionAllViewBtn: document.getElementById("sessionAllViewBtn"),
+      toggleNavDrawerBtn: document.getElementById("toggleNavDrawerBtn"),
+      navigatorPanel: document.getElementById("navigatorPanel"),
+      navigatorLegend: document.getElementById("navigatorLegend"),
+      finishSessionBtn: document.getElementById("finishSessionBtn"),
+      gradedBanner: document.getElementById("gradedBanner"),
+      bannerScore10: document.getElementById("bannerScore10"),
+      bannerAccuracyTitle: document.getElementById("bannerAccuracyTitle"),
+      bannerCorrectCount: document.getElementById("bannerCorrectCount"),
+      bannerWrongCount: document.getElementById("bannerWrongCount"),
+      bannerUnansweredCount: document.getElementById("bannerUnansweredCount"),
+      bannerPercent: document.getElementById("bannerPercent"),
+      openFullSummaryBtn: document.getElementById("openFullSummaryBtn"),
+      retrySameSessionBtn: document.getElementById("retrySameSessionBtn"),
+      reviewFilterBtns: document.querySelectorAll(".review-filter-btn"),
+      sessionProgressBar: document.getElementById("sessionProgressBar"),
+      questionsContainer: document.getElementById("questionsContainer"),
+      navigatorGrid: document.getElementById("navigatorGrid"),
+      navFilterBadge: document.getElementById("navFilterBadge"),
+      resumeReviewBtn: document.getElementById("resumeReviewBtn"),
+      newSessionFromSummaryBtn: document.getElementById("newSessionFromSummaryBtn"),
+      sumScore10: document.getElementById("sumScore10"),
+      sumCorrect: document.getElementById("sumCorrect"),
+      sumWrong: document.getElementById("sumWrong"),
+      sumUnansweredPct: document.getElementById("sumUnansweredPct"),
+      sumTimeUsed: document.getElementById("sumTimeUsed"),
+      summaryItemsList: document.getElementById("summaryItemsList")
+    };
+
+    function computeScoreBreakdown() {
+      const total = state.sessionQuestions.length;
+      let correct = 0;
+      let wrong = 0;
+      let unanswered = 0;
+
+      for (const qObj of state.sessionQuestions) {
+        const chosen = state.userSelections[qObj.num];
+        const expected = ANSWER_KEY[qObj.num];
+        if (!chosen) {
+          unanswered++;
+        } else if (chosen === expected) {
+          correct++;
+        } else {
+          wrong++;
+        }
+      }
+
+      const score10 = total > 0 ? ((correct / total) * 10).toFixed(2) : "0.00";
+      const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+      return { total, correct, wrong, unanswered, score10, pct };
+    }
+
+    function getFilteredSessionIndices() {
+      return state.sessionQuestions
+        .map((qObj, idx) => ({ qObj, idx }))
+        .filter(({ qObj }) => {
+          if (!state.isSubmitted || state.reviewFilter === "all") return true;
+          const chosen = state.userSelections[qObj.num];
+          const expected = ANSWER_KEY[qObj.num];
+          const isCorrect = !!chosen && chosen === expected;
+          if (state.reviewFilter === "correct") return isCorrect;
+          if (state.reviewFilter === "wrong_or_blank") return !isCorrect;
+          return true;
+        });
+    }
+
+    function updateGradedBanner() {
+      if (!state.isSubmitted) {
+        els.gradedBanner.classList.add("hidden");
+        return;
+      }
+      els.gradedBanner.classList.remove("hidden");
+      const { total, correct, wrong, unanswered, score10, pct } = computeScoreBreakdown();
+      els.bannerScore10.textContent = score10;
+      els.bannerAccuracyTitle.textContent = `Hoàn thành chấm điểm (${correct}/${total} câu đúng)`;
+      els.bannerCorrectCount.textContent = correct;
+      els.bannerWrongCount.textContent = wrong;
+      els.bannerUnansweredCount.textContent = unanswered;
+      els.bannerPercent.textContent = `${pct}%`;
+
+      els.reviewFilterBtns.forEach((btn) => {
+        const active = btn.dataset.reviewFilter === state.reviewFilter;
+        btn.className = active
+          ? "review-filter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-teal-700 text-white transition-colors"
+          : "review-filter-btn px-3 py-1 rounded-lg text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors";
+      });
+    }
+
+    function updateNavigatorLegend() {
+      if (state.isSubmitted) {
+        els.navigatorLegend.innerHTML = `
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-emerald-600 inline-block shrink-0"></span>
+            <span>Làm đúng</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-rose-600 inline-block shrink-0"></span>
+            <span>Làm sai</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm border border-slate-300 dark:border-slate-600 bg-slate-100 dark:bg-slate-800 inline-block shrink-0"></span>
+            <span>Chưa làm</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm ring-2 ring-amber-400 inline-block shrink-0"></span>
+            <span>Đang gắn cờ</span>
+          </div>
+        `;
+      } else {
+        els.navigatorLegend.innerHTML = `
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-teal-600 inline-block shrink-0"></span>
+            <span>Đã chọn đáp án</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-amber-400 inline-block shrink-0"></span>
+            <span>Gắn cờ xem lại</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm bg-emerald-500 inline-block shrink-0"></span>
+            <span>Đã đánh dấu thuộc</span>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="w-3 h-3 rounded-sm border border-slate-300 dark:border-slate-600 bg-slate-50 dark:bg-slate-800 inline-block shrink-0"></span>
+            <span>Chưa chọn</span>
+          </div>
+        `;
+      }
+    }
+
+    // Start quiz session
+    function startSession() {
+      const mins = parseInt(els.customMinutesInput.value, 10);
+      state.customMinutes = Number.isNaN(mins) || mins < 1 ? 20 : Math.min(300, mins);
+      state.shuffleQuestions = els.shuffleQuestionsToggle.checked;
+      state.shuffleOptions = els.shuffleOptionsToggle.checked;
+      state.instantFeedback = els.instantFeedbackToggle.checked;
+      state.isSubmitted = false;
+      state.reviewFilter = "all";
+      state.activeViewMode = state.defaultViewMode;
+      state.sessionQuestions = buildSessionQuestions();
+      state.currentIndex = 0;
+      state.userSelections = {};
+      state.flaggedQuestions = {};
+      state.elapsedSeconds = 0;
+      state.remainingSeconds = state.customMinutes * 60;
+
+      els.setupScreen.classList.add("hidden");
+      els.summaryScreen.classList.add("hidden");
+      els.quizScreen.classList.remove("hidden");
+      els.headerTimerBox.classList.remove("hidden");
+      els.headerTimerBox.classList.add("flex");
+      els.finishSessionBtn.textContent = "Nộp bài & Chấm điểm";
+
+      updateGradedBanner();
+      updateNavigatorLegend();
+      syncViewToggleButtons();
+      renderQuestionsView();
+      renderNavigator();
+      updateSessionStats();
+      startTimerLoop();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function retrySameSession() {
+      state.isSubmitted = false;
+      state.reviewFilter = "all";
+      state.currentIndex = 0;
+      state.userSelections = {};
+      state.flaggedQuestions = {};
+      state.elapsedSeconds = 0;
+      state.remainingSeconds = state.customMinutes * 60;
+      els.summaryScreen.classList.add("hidden");
+      els.quizScreen.classList.remove("hidden");
+      els.finishSessionBtn.textContent = "Nộp bài & Chấm điểm";
+      updateGradedBanner();
+      updateNavigatorLegend();
+      renderQuestionsView();
+      renderNavigator();
+      updateSessionStats();
+      startTimerLoop();
+      showToast("Đã làm lại bộ câu hỏi của phiên hiện tại.");
+    }
+
+    function getQuestionCardHTML(qObj, idxInSession, showPrevNext = false) {
+      const scale = FONT_SCALES[state.fontScaleIndex];
+      const selectedOrig = state.userSelections[qObj.num] || null;
+      const expectedOrig = ANSWER_KEY[qObj.num];
+      const revealAnswer = state.isSubmitted || (state.instantFeedback && !!selectedOrig);
+      const isFlagged = !!state.flaggedQuestions[qObj.num];
+      const meta = studyMeta[qObj.num] || { mastered: false, note: "" };
+
+      const optionsHtml = qObj.renderedOptions
+        .map((opt) => {
+          const isChosen = selectedOrig === opt.origKey;
+          const isRightOpt = opt.origKey === expectedOrig;
+
+          let cardStyle =
+            "border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900/60 hover:border-teal-500/50 hover:bg-slate-50/70 dark:hover:bg-slate-800/60";
+          let badgeStyle =
+            "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-300 dark:border-slate-700";
+          let statusTag = "";
+
+          if (revealAnswer) {
+            if (isRightOpt) {
+              cardStyle =
+                "border-emerald-600 bg-emerald-50/90 dark:bg-emerald-950/50 dark:border-emerald-500 ring-1 ring-emerald-600/30";
+              badgeStyle =
+                "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-600 dark:border-emerald-500";
+              statusTag =
+                '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-900/70 text-emerald-800 dark:text-emerald-200 shrink-0">Đáp án đúng</span>';
+            } else if (isChosen && !isRightOpt) {
+              cardStyle =
+                "border-rose-600 bg-rose-50/90 dark:bg-rose-950/50 dark:border-rose-500 ring-1 ring-rose-600/30";
+              badgeStyle =
+                "bg-rose-600 dark:bg-rose-500 text-white border-rose-600 dark:border-rose-500";
+              statusTag =
+                '<span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-rose-100 dark:bg-rose-900/70 text-rose-800 dark:text-rose-200 shrink-0">Bạn chọn</span>';
+            }
+          } else if (isChosen) {
+            cardStyle =
+              "border-teal-600 bg-teal-50/80 dark:bg-teal-950/50 dark:border-teal-500 ring-1 ring-teal-600/30";
+            badgeStyle =
+              "bg-teal-700 dark:bg-teal-500 text-white border-teal-700 dark:border-teal-500";
+          }
+
+          return `
+            <button
+              type="button"
+              data-qnum="${qObj.num}"
+              data-orig-key="${opt.origKey}"
+              class="option-select-btn w-full text-left p-3.5 sm:p-4 rounded-xl border transition-all flex items-start justify-between gap-3 cursor-pointer ${cardStyle}"
+            >
+              <span class="flex items-start gap-3 flex-1 min-w-0">
+                <span class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg border font-bold text-xs sm:text-sm flex items-center justify-center shrink-0 mt-0.5 transition-colors ${badgeStyle}">
+                  ${opt.displayKey}
+                </span>
+                <span class="${scale.optClass} text-slate-800 dark:text-slate-100 leading-relaxed flex-1">
+                  ${escapeHTML(opt.text)}
+                </span>
+              </span>
+              ${statusTag}
+            </button>
+          `;
+        })
+        .join("");
+
+      const expectedRendered = qObj.renderedOptions.find((o) => o.origKey === expectedOrig);
+      const gradingFeedbackHtml = revealAnswer
+        ? (() => {
+            const isCorrect = !!selectedOrig && selectedOrig === expectedOrig;
+            const isBlank = !selectedOrig;
+            const boxCls = isCorrect
+              ? "bg-emerald-50/80 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800/60 text-emerald-900 dark:text-emerald-200"
+              : "bg-rose-50/80 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800/60 text-rose-900 dark:text-rose-200";
+            const headline = isCorrect
+              ? "✓ Chính xác"
+              : isBlank
+                ? "✕ Chưa chọn đáp án"
+                : "✕ Chưa chính xác";
+            return `
+              <div class="mt-3.5 p-3 rounded-xl border text-xs sm:text-sm ${boxCls}">
+                <span class="font-bold">${headline}</span>
+                <span> — Đáp án đúng: <strong>${expectedRendered ? expectedRendered.displayKey : expectedOrig}</strong></span>
+              </div>
+            `;
+          })()
+        : "";
+
+      const prevDisabled = idxInSession === 0 ? "opacity-40 pointer-events-none" : "hover:bg-slate-200 dark:hover:bg-slate-700";
+      const nextDisabled =
+        idxInSession === state.sessionQuestions.length - 1
+          ? "opacity-40 pointer-events-none"
+          : "hover:bg-teal-800 dark:hover:bg-teal-500";
+
+      const navFooterHtml = showPrevNext
+        ? `
+          <div class="pt-4 mt-5 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between gap-3">
+            <button
+              type="button"
+              id="prevQuestionBtn"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 flex items-center gap-1.5 transition-colors ${prevDisabled}"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+              <span>Câu trước</span>
+            </button>
+
+            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium tabular-nums">
+              Vị trí ${idxInSession + 1} / ${state.sessionQuestions.length}
+            </span>
+
+            <button
+              type="button"
+              id="nextQuestionBtn"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 dark:bg-teal-600 text-white flex items-center gap-1.5 transition-colors ${nextDisabled}"
+            >
+              <span>Câu tiếp theo</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        `
+        : "";
+
+      return `
+        <article id="q-card-${qObj.num}" class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-6 shadow-xs transition-all">
+          <!-- Question Header -->
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-lg bg-teal-700/10 dark:bg-teal-400/15 text-teal-800 dark:text-teal-300 font-bold text-xs sm:text-sm tabular-nums">
+                Câu ${qObj.num}
+              </span>
+              <span class="text-xs text-slate-400 dark:text-slate-500">
+                #${idxInSession + 1} trong phiên
+              </span>
+            </div>
+
+            <div class="flex items-center gap-1.5 sm:gap-2">
+              <button
+                type="button"
+                data-qnum="${qObj.num}"
+                class="toggle-mastered-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ${
+                  meta.mastered
+                    ? "bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border-emerald-300 dark:border-emerald-700"
+                    : "bg-slate-50 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-emerald-400"
+                }"
+              >
+                ${meta.mastered ? "✓ Đã thuộc" : "Đánh dấu thuộc"}
+              </button>
+
+              <button
+                type="button"
+                data-qnum="${qObj.num}"
+                class="toggle-flag-btn px-2.5 py-1 rounded-lg text-xs font-semibold border transition-colors cursor-pointer ${
+                  isFlagged
+                    ? "bg-amber-50 dark:bg-amber-950/50 text-amber-700 dark:text-amber-300 border-amber-300 dark:border-amber-700"
+                    : "bg-slate-50 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-amber-400"
+                }"
+              >
+                ${isFlagged ? "⚑ Đã gắn cờ" : "⚑ Gắn cờ"}
+              </button>
+            </div>
+          </div>
+
+          <!-- Verbatim Question Prompt -->
+          <h2 class="question-text ${scale.qClass} font-semibold text-slate-900 dark:text-white leading-snug mb-4">
+            ${escapeHTML(qObj.q)}
+          </h2>
+
+          <!-- Verbatim Options A, B, C, D -->
+          <div class="space-y-2.5">
+            ${optionsHtml}
+          </div>
+
+          ${gradingFeedbackHtml}
+
+          <!-- Personal Self-Check Note -->
+          <div class="mt-4 pt-3.5 border-t border-slate-100 dark:border-slate-800">
+            <label for="note-input-${qObj.num}" class="block text-[11px] font-semibold uppercase tracking-wider text-slate-400 dark:text-slate-500 mb-1.5">
+              Ghi chú / Đáp án tự đối chiếu của bạn
+            </label>
+            <input
+              id="note-input-${qObj.num}"
+              data-qnum="${qObj.num}"
+              type="text"
+              value="${escapeAttr(meta.note || "")}"
+              placeholder="VD: Đáp án đối chiếu giáo trình / lưu ý..."
+              class="note-input w-full px-3 py-2 rounded-xl text-xs sm:text-sm bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-teal-600/40"
+            />
+          </div>
+
+          ${navFooterHtml}
+        </article>
+      `;
+    }
+
+    function renderQuestionsView() {
+      if (!state.sessionQuestions.length) return;
+      const filtered = getFilteredSessionIndices();
+      if (!filtered.length) {
+        els.questionsContainer.innerHTML = `
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 text-center space-y-3">
+            <p class="text-sm sm:text-base font-semibold text-slate-700 dark:text-slate-200">
+              Không có câu hỏi nào thuộc bộ lọc hiện tại.
+            </p>
+            <button
+              type="button"
+              id="resetFilterEmptyBtn"
+              class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 text-white"
+            >
+              Hiển thị tất cả câu hỏi
+            </button>
+          </div>
+        `;
+        const resetBtn = document.getElementById("resetFilterEmptyBtn");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", () => {
+            state.reviewFilter = "all";
+            updateGradedBanner();
+            renderQuestionsView();
+          });
+        }
+        return;
+      }
+
+      if (state.activeViewMode === "single") {
+        const currentEntry = filtered.find((e) => e.idx === state.currentIndex) || filtered[0];
+        state.currentIndex = currentEntry.idx;
+        els.questionsContainer.innerHTML = getQuestionCardHTML(currentEntry.qObj, currentEntry.idx, true);
+      } else {
+        els.questionsContainer.innerHTML = filtered
+          .map(({ qObj, idx }) => getQuestionCardHTML(qObj, idx, false))
+          .join("");
+      }
+      bindQuestionCardEvents();
+    }
+
+    function bindQuestionCardEvents() {
+      els.questionsContainer.querySelectorAll(".option-select-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (state.isSubmitted) {
+            showToast("Bài đã được chấm điểm. Nhấn 'Làm lại phiên này' để chọn lại đáp án.", "warn");
+            return;
+          }
+          const qNum = parseInt(btn.dataset.qnum, 10);
+          const origKey = btn.dataset.origKey;
+          if (state.userSelections[qNum] === origKey) {
+            delete state.userSelections[qNum];
+          } else {
+            state.userSelections[qNum] = origKey;
+          }
+          renderQuestionsView();
+          renderNavigator();
+          updateSessionStats();
+        });
+      });
+
+      els.questionsContainer.querySelectorAll(".toggle-flag-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const qNum = parseInt(btn.dataset.qnum, 10);
+          state.flaggedQuestions[qNum] = !state.flaggedQuestions[qNum];
+          renderQuestionsView();
+          renderNavigator();
+          updateSessionStats();
+        });
+      });
+
+      els.questionsContainer.querySelectorAll(".toggle-mastered-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const qNum = parseInt(btn.dataset.qnum, 10);
+          const cur = studyMeta[qNum] || { mastered: false, note: "" };
+          studyMeta[qNum] = { ...cur, mastered: !cur.mastered };
+          saveStudyMeta();
+          renderQuestionsView();
+          renderNavigator();
+          updateSessionStats();
+        });
+      });
+
+      els.questionsContainer.querySelectorAll(".note-input").forEach((input) => {
+        input.addEventListener("input", () => {
+          const qNum = parseInt(input.dataset.qnum, 10);
+          const cur = studyMeta[qNum] || { mastered: false, note: "" };
+          studyMeta[qNum] = { ...cur, note: input.value };
+          saveStudyMeta();
+        });
+      });
+
+      const prevBtn = document.getElementById("prevQuestionBtn");
+      const nextBtn = document.getElementById("nextQuestionBtn");
+      if (prevBtn) {
+        prevBtn.addEventListener("click", () => goToQuestionIndex(state.currentIndex - 1));
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener("click", () => goToQuestionIndex(state.currentIndex + 1));
+      }
+    }
+
+    function goToQuestionIndex(targetIdx) {
+      if (targetIdx < 0 || targetIdx >= state.sessionQuestions.length) return;
+      state.currentIndex = targetIdx;
+      if (state.activeViewMode === "single") {
+        renderQuestionsView();
+        renderNavigator();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        const targetQ = state.sessionQuestions[targetIdx];
+        const cardEl = document.getElementById(`q-card-${targetQ.num}`);
+        if (cardEl) {
+          cardEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
+        renderNavigator();
+      }
+      // Hide mobile nav drawer after jumping
+      if (window.innerWidth < 1024) {
+        els.navigatorPanel.classList.add("hidden");
+      }
+    }
+
+    function renderNavigator() {
+      els.navFilterBadge.textContent = `${state.sessionQuestions.length} câu`;
+      els.navigatorGrid.innerHTML = state.sessionQuestions
+        .map((qObj, idx) => {
+          const hasAns = !!state.userSelections[qObj.num];
+          const isFlag = !!state.flaggedQuestions[qObj.num];
+          const isMastered = !!(studyMeta[qObj.num] && studyMeta[qObj.num].mastered);
+          const isCurrent = state.activeViewMode === "single" && idx === state.currentIndex;
+
+          let colorCls =
+            "bg-slate-50 dark:bg-slate-800/70 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-teal-500";
+
+          if (state.isSubmitted) {
+            const expected = ANSWER_KEY[qObj.num];
+            if (!hasAns) {
+              colorCls =
+                "bg-slate-100 dark:bg-slate-800/90 text-slate-500 dark:text-slate-400 border-slate-300 dark:border-slate-700";
+            } else if (hasAns === expected) {
+              colorCls =
+                "bg-emerald-600 dark:bg-emerald-500 text-white border-emerald-700 dark:border-emerald-400";
+            } else {
+              colorCls =
+                "bg-rose-600 dark:bg-rose-500 text-white border-rose-700 dark:border-rose-400";
+            }
+          } else if (isFlag) {
+            colorCls =
+              "bg-amber-100 dark:bg-amber-900/50 text-amber-900 dark:text-amber-200 border-amber-400 dark:border-amber-600";
+          } else if (hasAns) {
+            colorCls =
+              "bg-teal-600 dark:bg-teal-500 text-white border-teal-700 dark:border-teal-400";
+          } else if (isMastered) {
+            colorCls =
+              "bg-emerald-100 dark:bg-emerald-900/50 text-emerald-900 dark:text-emerald-200 border-emerald-400 dark:border-emerald-600";
+          }
+
+          const ringCls = isCurrent ? "ring-2 ring-offset-1 ring-teal-600 dark:ring-offset-slate-900 font-extrabold" : "font-semibold";
+          const flagDot = state.isSubmitted && isFlag ? "ring-2 ring-amber-400" : "";
+
+          return `
+            <button
+              type="button"
+              data-idx="${idx}"
+              class="nav-jump-btn h-9 rounded-lg border text-xs tabular-nums transition-all cursor-pointer ${colorCls} ${ringCls} ${flagDot}"
+              title="Câu ${qObj.num}"
+            >
+              ${qObj.num}
+            </button>
+          `;
+        })
+        .join("");
+
+      els.navigatorGrid.querySelectorAll(".nav-jump-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = parseInt(btn.dataset.idx, 10);
+          goToQuestionIndex(idx);
+        });
+      });
+    }
+
+    function updateSessionStats() {
+      const total = state.sessionQuestions.length;
+      let ansCount = 0;
+      let flagCount = 0;
+      let masteredCount = 0;
+
+      for (const qObj of state.sessionQuestions) {
+        if (state.userSelections[qObj.num]) ansCount++;
+        if (state.flaggedQuestions[qObj.num]) flagCount++;
+        if (studyMeta[qObj.num] && studyMeta[qObj.num].mastered) masteredCount++;
+      }
+
+      els.answeredCounter.textContent = ansCount;
+      els.totalSessionCounter.textContent = total;
+      els.flaggedCounter.textContent = flagCount;
+      els.masteredCounter.textContent = masteredCount;
+
+      const pct = total > 0 ? Math.round((ansCount / total) * 100) : 0;
+      els.sessionProgressBar.style.width = `${pct}%`;
+    }
+
+    function openSummaryScreen() {
+      stopTimer();
+      state.isSubmitted = true;
+      els.finishSessionBtn.textContent = "Xem kết quả chấm";
+      updateGradedBanner();
+      updateNavigatorLegend();
+      renderQuestionsView();
+      renderNavigator();
+
+      els.quizScreen.classList.add("hidden");
+      els.setupScreen.classList.add("hidden");
+      els.summaryScreen.classList.remove("hidden");
+
+      const { correct, wrong, unanswered, score10, pct } = computeScoreBreakdown();
+
+      els.sumScore10.textContent = score10;
+      els.sumCorrect.textContent = correct;
+      els.sumWrong.textContent = wrong;
+      els.sumUnansweredPct.textContent = `${unanswered} • ${pct}%`;
+      els.sumTimeUsed.textContent = formatClock(state.elapsedSeconds);
+
+      els.summaryItemsList.innerHTML = state.sessionQuestions
+        .map((qObj, idx) => {
+          const chosenOrig = state.userSelections[qObj.num];
+          const expectedOrig = ANSWER_KEY[qObj.num];
+          const chosenRendered = qObj.renderedOptions.find((o) => o.origKey === chosenOrig);
+          const expectedRendered = qObj.renderedOptions.find((o) => o.origKey === expectedOrig);
+          const isCorrect = !!chosenOrig && chosenOrig === expectedOrig;
+
+          const chosenLabel = chosenRendered
+            ? `Phương án ${chosenRendered.displayKey}: ${chosenRendered.text}`
+            : "Chưa chọn phương án";
+          const expectedLabel = expectedRendered
+            ? `Phương án ${expectedRendered.displayKey}: ${expectedRendered.text}`
+            : `Phương án ${expectedOrig}`;
+
+          const verdictBadge = !chosenOrig
+            ? '<span class="px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold">Chưa làm</span>'
+            : isCorrect
+              ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-200 font-bold">✓ Đúng</span>'
+              : '<span class="px-2 py-0.5 rounded-full bg-rose-100 dark:bg-rose-900/60 text-rose-800 dark:text-rose-200 font-bold">✕ Sai</span>';
+
+          const meta = studyMeta[qObj.num] || { mastered: false, note: "" };
+          const isFlag = !!state.flaggedQuestions[qObj.num];
+
+          return `
+            <div class="p-4 bg-white dark:bg-slate-900 space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="text-xs font-bold text-teal-800 dark:text-teal-300 tabular-nums">
+                  #${idx + 1} • Câu ${qObj.num}
+                </span>
+                <div class="flex flex-wrap items-center gap-1.5 text-[11px]">
+                  ${verdictBadge}
+                  ${isFlag ? '<span class="px-2 py-0.5 rounded-full bg-amber-100 dark:bg-amber-900/50 text-amber-800 dark:text-amber-300 font-semibold">Gắn cờ</span>' : ""}
+                  ${meta.mastered ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 font-semibold">Đã thuộc</span>' : ""}
+                </div>
+              </div>
+              <div class="text-xs sm:text-sm font-medium text-slate-900 dark:text-white">${escapeHTML(qObj.q)}</div>
+              <div class="text-xs text-slate-600 dark:text-slate-300">
+                <strong>Bạn chọn:</strong> ${escapeHTML(chosenLabel)}
+              </div>
+              <div class="text-xs text-emerald-700 dark:text-emerald-400">
+                <strong>Đáp án đúng:</strong> ${escapeHTML(expectedLabel)}
+              </div>
+              ${
+                meta.note && meta.note.trim()
+                  ? `<div class="text-xs text-teal-700 dark:text-teal-400"><strong>Ghi chú:</strong> ${escapeHTML(meta.note)}</div>`
+                  : ""
+              }
+            </div>
+          `;
+        })
+        .join("");
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function returnToSetup() {
+      stopTimer();
+      els.headerTimerBox.classList.add("hidden");
+      els.headerTimerBox.classList.remove("flex");
+      els.quizScreen.classList.add("hidden");
+      els.summaryScreen.classList.add("hidden");
+      els.setupScreen.classList.remove("hidden");
+      updateSavedStatsBadge();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // HTML escaping helpers
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function escapeAttr(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/"/g, "&quot;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;");
+    }
+
+    // Event bindings
+    function bindEvents() {
+      els.themeToggleBtn.addEventListener("click", () => {
+        const isDark = !document.documentElement.classList.contains("dark");
+        applyTheme(isDark);
+      });
+
+      els.fontSizeBtn.addEventListener("click", () => {
+        state.fontScaleIndex = (state.fontScaleIndex + 1) % FONT_SCALES.length;
+        try {
+          localStorage.setItem(STORAGE_KEYS.FONT_SIZE, String(state.fontScaleIndex));
+        } catch (e) {}
+        updateFontBtnTitle();
+        if (!els.quizScreen.classList.contains("hidden")) {
+          renderQuestionsView();
+        }
+        showToast(`Đã đổi cỡ chữ: ${FONT_SCALES[state.fontScaleIndex].label}`);
+      });
+
+      els.brandHomeBtn.addEventListener("click", returnToSetup);
+      els.backToSetupBtn.addEventListener("click", returnToSetup);
+      els.newSessionFromSummaryBtn.addEventListener("click", returnToSetup);
+
+      els.resumeReviewBtn.addEventListener("click", () => {
+        els.summaryScreen.classList.add("hidden");
+        els.quizScreen.classList.remove("hidden");
+        if (!state.isSubmitted) {
+          startTimerLoop();
+        }
+      });
+
+      els.openFullSummaryBtn.addEventListener("click", openSummaryScreen);
+      els.retrySameSessionBtn.addEventListener("click", retrySameSession);
+
+      els.reviewFilterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.reviewFilter = btn.dataset.reviewFilter;
+          updateGradedBanner();
+          renderQuestionsView();
+        });
+      });
+
+      els.resetSavedDataBtn.addEventListener("click", () => {
+        studyMeta = {};
+        saveStudyMeta();
+        showToast("Đã xóa dữ liệu đánh dấu thuộc và ghi chú đã lưu.");
+      });
+
+      els.countModeBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const raw = btn.dataset.count;
+          state.selectedCountMode = raw === "all" ? "all" : parseInt(raw, 10);
+          syncSetupUI();
+        });
+      });
+
+      els.timerRadios.forEach((radio) => {
+        radio.addEventListener("change", () => {
+          state.timerEnabled = radio.value === "true";
+          syncSetupUI();
+        });
+      });
+
+      els.viewModeBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.defaultViewMode = btn.dataset.view;
+          syncSetupUI();
+        });
+      });
+
+      els.startQuizBtn.addEventListener("click", startSession);
+
+      els.quickToggleTimerBtn.addEventListener("click", () => {
+        state.timerEnabled = !state.timerEnabled;
+        if (state.timerEnabled && state.remainingSeconds <= 0) {
+          state.remainingSeconds = state.customMinutes * 60;
+        }
+        renderTimerDisplay();
+        showToast(state.timerEnabled ? "Đã bật chế độ tính giờ." : "Đã tắt chế độ tính giờ.");
+      });
+
+      els.sessionSingleViewBtn.addEventListener("click", () => {
+        state.activeViewMode = "single";
+        syncViewToggleButtons();
+        renderQuestionsView();
+        renderNavigator();
+      });
+
+      els.sessionAllViewBtn.addEventListener("click", () => {
+        state.activeViewMode = "all";
+        syncViewToggleButtons();
+        renderQuestionsView();
+        renderNavigator();
+      });
+
+      els.toggleNavDrawerBtn.addEventListener("click", () => {
+        els.navigatorPanel.classList.toggle("hidden");
+      });
+
+      els.finishSessionBtn.addEventListener("click", openSummaryScreen);
+
+      // Keyboard shortcuts in single-question mode
+      document.addEventListener("keydown", (e) => {
+        if (els.quizScreen.classList.contains("hidden")) return;
+        const activeTag = document.activeElement && document.activeElement.tagName;
+        if (activeTag === "INPUT" || activeTag === "TEXTAREA") return;
+
+        if (state.activeViewMode === "single" && state.sessionQuestions.length > 0) {
+          const qObj = state.sessionQuestions[state.currentIndex];
+          const keyMap = {
+            "1": 0,
+            "a": 0,
+            "A": 0,
+            "2": 1,
+            "b": 1,
+            "B": 1,
+            "3": 2,
+            "c": 2,
+            "C": 2,
+            "4": 3,
+            "d": 3,
+            "D": 3
+          };
+          if (Object.prototype.hasOwnProperty.call(keyMap, e.key)) {
+            if (state.isSubmitted) {
+              showToast("Bài đã được chấm điểm. Nhấn 'Làm lại phiên này' để chọn lại đáp án.", "warn");
+              return;
+            }
+            const opt = qObj.renderedOptions[keyMap[e.key]];
+            if (opt) {
+              if (state.userSelections[qObj.num] === opt.origKey) {
+                delete state.userSelections[qObj.num];
+              } else {
+                state.userSelections[qObj.num] = opt.origKey;
+              }
+              renderQuestionsView();
+              renderNavigator();
+              updateSessionStats();
+            }
+          } else if (e.key === "ArrowRight") {
+            goToQuestionIndex(state.currentIndex + 1);
+          } else if (e.key === "ArrowLeft") {
+            goToQuestionIndex(state.currentIndex - 1);
+          }
+        }
+      });
+
+      // Keep navigator visible on desktop resize
+      window.addEventListener("resize", () => {
+        if (window.innerWidth >= 1024 && !els.quizScreen.classList.contains("hidden")) {
+          els.navigatorPanel.classList.remove("hidden");
+        }
+      });
+    }
+
+    // Initialize application
+    initTheme();
+    initFontScale();
+    updateSavedStatsBadge();
+    syncSetupUI();
+    bindEvents();
+  </script>
+</body>
+</html>
