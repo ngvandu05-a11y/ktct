@@ -108,6 +108,20 @@
           </button>
         </div>
 
+        <!-- History Screen Toggle Button -->
+        <button
+          id="openHistoryHeaderBtn"
+          type="button"
+          class="px-2.5 sm:px-3 py-1.5 rounded-xl bg-white dark:bg-slate-900 hover:bg-teal-50 dark:hover:bg-slate-800 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200 text-xs font-semibold flex items-center gap-1.5 transition-colors cursor-pointer"
+          title="Xem lịch sử các lần làm bài"
+        >
+          <svg class="w-4 h-4 text-teal-700 dark:text-teal-400 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span>Lịch sử</span>
+          <span id="headerHistoryCountBadge" class="px-1.5 py-0.2 rounded-full text-[11px] font-bold bg-teal-100 dark:bg-teal-900/70 text-teal-800 dark:text-teal-200 tabular-nums">0</span>
+        </button>
+
         <!-- Font size cycle button -->
         <button
           id="fontSizeBtn"
@@ -170,9 +184,17 @@
               </div>
             </div>
             <button
+              id="openHistorySetupBtn"
+              type="button"
+              class="px-3.5 py-2.5 rounded-xl text-xs font-bold text-teal-800 dark:text-teal-200 bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/60 dark:hover:bg-teal-900/60 border border-teal-200/90 dark:border-teal-800/70 flex items-center justify-between gap-2 transition-colors cursor-pointer"
+            >
+              <span>Lịch sử làm bài</span>
+              <span id="setupHistoryCountBadge" class="px-2 py-0.5 rounded-full bg-teal-700 text-white text-[11px] font-bold tabular-nums">0 lần</span>
+            </button>
+            <button
               id="resetSavedDataBtn"
               type="button"
-              class="px-3.5 py-2 rounded-xl text-xs font-semibold text-rose-700 dark:text-rose-300 bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-950/80 border border-rose-200/80 dark:border-rose-900/60 transition-colors"
+              class="px-3.5 py-2 rounded-xl text-xs font-semibold text-rose-700 dark:text-rose-300 bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-950/80 border border-rose-200/80 dark:border-rose-900/60 transition-colors cursor-pointer"
             >
               Xóa dữ liệu ghi nhớ
             </button>
@@ -593,9 +615,16 @@
               Quay lại xem bài
             </button>
             <button
+              id="openHistoryFromSummaryBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/60 dark:hover:bg-teal-900/60 text-teal-800 dark:text-teal-200 border border-teal-200 dark:border-teal-800 transition-colors cursor-pointer"
+            >
+              Lịch sử làm bài
+            </button>
+            <button
               id="newSessionFromSummaryBtn"
               type="button"
-              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors cursor-pointer"
             >
               Tạo phiên mới
             </button>
@@ -633,6 +662,98 @@
           </h3>
           <div id="summaryItemsList" class="divide-y divide-slate-200/80 dark:divide-slate-800 border border-slate-200/80 dark:border-slate-800 rounded-xl overflow-hidden"></div>
         </div>
+      </div>
+    </section>
+
+    <!-- HISTORY SCREEN -->
+    <section id="historyScreen" class="hidden space-y-6">
+      <!-- Top History Header Card -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-5 sm:p-7 shadow-xs">
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 dark:bg-teal-950/70 text-teal-800 dark:text-teal-300 text-xs font-semibold border border-teal-200/70 dark:border-teal-800/60">
+              <span>Lưu trữ cục bộ trên trình duyệt</span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white">
+              Lịch sử các lần làm bài
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+              Xem lại điểm số, thời gian hoàn thành, danh sách từng câu hỏi, phương án bạn đã chọn và đáp án chuẩn của mỗi lần nộp bài.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+            <button
+              id="backFromHistoryBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 flex items-center gap-1.5 transition-colors cursor-pointer"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+              </svg>
+              <span>Quay lại</span>
+            </button>
+            <button
+              id="clearAllHistoryBtn"
+              type="button"
+              class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-rose-700 dark:text-rose-300 bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/50 dark:hover:bg-rose-950/80 border border-rose-200/80 dark:border-rose-900/60 transition-colors cursor-pointer"
+            >
+              Xóa toàn bộ lịch sử
+            </button>
+          </div>
+        </div>
+
+        <!-- Inline Confirm Clear Banner (custom UI, no browser confirm()) -->
+        <div id="confirmClearHistoryBox" class="hidden mt-4 p-4 rounded-xl bg-rose-50/90 dark:bg-rose-950/50 border border-rose-200 dark:border-rose-800/70 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="text-xs sm:text-sm text-rose-900 dark:text-rose-200 font-medium">
+            Bạn có chắc chắn muốn xóa toàn bộ lịch sử các lần làm bài đã lưu không? Thao tác này không thể hoàn tác.
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button
+              id="cancelClearHistoryBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 cursor-pointer"
+            >
+              Hủy
+            </button>
+            <button
+              id="confirmClearHistoryActionBtn"
+              type="button"
+              class="px-3 py-1.5 rounded-lg text-xs font-bold bg-rose-600 hover:bg-rose-700 text-white cursor-pointer"
+            >
+              Xác nhận xóa
+            </button>
+          </div>
+        </div>
+
+        <!-- Aggregate History Stats -->
+        <div id="historyAggregateBar" class="mt-5 pt-5 border-t border-slate-100 dark:border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Tổng số lần làm bài</div>
+            <div id="histTotalAttempts" class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5 tabular-nums">0</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-teal-50/70 dark:bg-teal-950/30 border border-teal-200/70 dark:border-teal-800/60">
+            <div class="text-xs text-teal-800 dark:text-teal-300">Điểm cao nhất</div>
+            <div id="histBestScore" class="text-xl font-extrabold text-teal-700 dark:text-teal-300 mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Điểm trung bình</div>
+            <div id="histAvgScore" class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5 tabular-nums">—</div>
+          </div>
+          <div class="p-3.5 rounded-xl bg-[#FAF8F5] dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/70">
+            <div class="text-xs text-slate-500 dark:text-slate-400">Tổng lượt câu đã luyện</div>
+            <div id="histTotalQuestionsDone" class="text-xl font-extrabold text-slate-900 dark:text-white mt-0.5 tabular-nums">0</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Master-Detail Layout for History List & Selected Attempt Detail -->
+      <div id="historyContentGrid" class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        <!-- Left 5 cols: Attempt Cards List -->
+        <div class="lg:col-span-5 space-y-3" id="historyAttemptsList"></div>
+
+        <!-- Right 7 cols: Detailed Breakdown of Selected Attempt -->
+        <div class="lg:col-span-7" id="historyAttemptDetailPane"></div>
       </div>
     </section>
   </main>
@@ -2082,8 +2203,50 @@
     const STORAGE_KEYS = {
       THEME: "ktct_160_300_theme_v1",
       STUDY_DATA: "ktct_160_300_study_data_v1",
-      FONT_SIZE: "ktct_160_300_font_v1"
+      FONT_SIZE: "ktct_160_300_font_v1",
+      QUIZ_HISTORY: "ktct_160_300_quiz_history_v1"
     };
+
+    const MAX_HISTORY_RECORDS = 100;
+
+    function loadQuizHistory() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.QUIZ_HISTORY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return Array.isArray(parsed) ? parsed : [];
+      } catch (e) {
+        return [];
+      }
+    }
+
+    function saveQuizHistory(records) {
+      try {
+        localStorage.setItem(STORAGE_KEYS.QUIZ_HISTORY, JSON.stringify(records));
+      } catch (e) {
+        showToast("Bộ nhớ trình duyệt đầy, không thể lưu thêm lịch sử.", "warn");
+      }
+      updateHistoryCountBadges();
+    }
+
+    function updateHistoryCountBadges() {
+      const count = quizHistory.length;
+      if (els.headerHistoryCountBadge) {
+        els.headerHistoryCountBadge.textContent = String(count);
+      }
+      if (els.setupHistoryCountBadge) {
+        els.setupHistoryCountBadge.textContent = `${count} lần`;
+      }
+    }
+
+    function formatDateTimeVN(isoStr) {
+      try {
+        const d = new Date(isoStr);
+        const pad = (n) => String(n).padStart(2, "0");
+        return `${pad(d.getDate())}/${pad(d.getMonth() + 1)}/${d.getFullYear()} • ${pad(d.getHours())}:${pad(d.getMinutes())}`;
+      } catch (e) {
+        return isoStr || "";
+      }
+    }
 
     // Persistent study metadata per question number (mastered, note)
     function loadStudyMeta() {
@@ -2315,9 +2478,14 @@
     }
 
     let studyMeta = loadStudyMeta();
+    let quizHistory = loadQuizHistory();
 
     // Application state
     const state = {
+      currentAttemptSaved: false,
+      selectedHistoryId: null,
+      historyDetailFilter: "all", // 'all' | 'wrong_or_blank' | 'correct'
+      previousScreenBeforeHistory: "setup",
       selectedCountMode: 20, // 20, 30, 50, 'all'
       timerEnabled: true,
       customMinutes: 24,
@@ -2404,7 +2572,24 @@
       sumWrong: document.getElementById("sumWrong"),
       sumUnansweredPct: document.getElementById("sumUnansweredPct"),
       sumTimeUsed: document.getElementById("sumTimeUsed"),
-      summaryItemsList: document.getElementById("summaryItemsList")
+      summaryItemsList: document.getElementById("summaryItemsList"),
+      openHistoryHeaderBtn: document.getElementById("openHistoryHeaderBtn"),
+      headerHistoryCountBadge: document.getElementById("headerHistoryCountBadge"),
+      openHistorySetupBtn: document.getElementById("openHistorySetupBtn"),
+      setupHistoryCountBadge: document.getElementById("setupHistoryCountBadge"),
+      openHistoryFromSummaryBtn: document.getElementById("openHistoryFromSummaryBtn"),
+      historyScreen: document.getElementById("historyScreen"),
+      backFromHistoryBtn: document.getElementById("backFromHistoryBtn"),
+      clearAllHistoryBtn: document.getElementById("clearAllHistoryBtn"),
+      confirmClearHistoryBox: document.getElementById("confirmClearHistoryBox"),
+      cancelClearHistoryBtn: document.getElementById("cancelClearHistoryBtn"),
+      confirmClearHistoryActionBtn: document.getElementById("confirmClearHistoryActionBtn"),
+      histTotalAttempts: document.getElementById("histTotalAttempts"),
+      histBestScore: document.getElementById("histBestScore"),
+      histAvgScore: document.getElementById("histAvgScore"),
+      histTotalQuestionsDone: document.getElementById("histTotalQuestionsDone"),
+      historyAttemptsList: document.getElementById("historyAttemptsList"),
+      historyAttemptDetailPane: document.getElementById("historyAttemptDetailPane")
     };
 
     function computeScoreBreakdown() {
@@ -2516,6 +2701,7 @@
       state.shuffleOptions = els.shuffleOptionsToggle.checked;
       state.instantFeedback = els.instantFeedbackToggle.checked;
       state.isSubmitted = false;
+      state.currentAttemptSaved = false;
       state.reviewFilter = "all";
       state.activeViewMode = state.defaultViewMode;
       state.sessionQuestions = buildSessionQuestions();
@@ -2544,6 +2730,7 @@
 
     function retrySameSession() {
       state.isSubmitted = false;
+      state.currentAttemptSaved = false;
       state.reviewFilter = "all";
       state.currentIndex = 0;
       state.userSelections = {};
@@ -2960,9 +3147,65 @@
       els.sessionProgressBar.style.width = `${pct}%`;
     }
 
+    function recordCurrentAttemptToHistory() {
+      if (state.currentAttemptSaved || !state.sessionQuestions.length) return;
+      state.currentAttemptSaved = true;
+
+      const { total, correct, wrong, unanswered, score10, pct } = computeScoreBreakdown();
+      const modeLabel =
+        state.selectedCountMode === "all"
+          ? `Toàn bộ (${total} câu)`
+          : `Ngẫu nhiên ${total} câu`;
+
+      const items = state.sessionQuestions.map((qObj) => {
+        const chosenOrig = state.userSelections[qObj.num] || null;
+        const expectedOrig = ANSWER_KEY[qObj.num];
+        const chosenRendered = qObj.renderedOptions.find((o) => o.origKey === chosenOrig);
+        const expectedRendered = qObj.renderedOptions.find((o) => o.origKey === expectedOrig);
+        const meta = studyMeta[qObj.num] || { mastered: false, note: "" };
+
+        return {
+          num: qObj.num,
+          q: qObj.q,
+          chosenOrig,
+          chosenDisplayKey: chosenRendered ? chosenRendered.displayKey : null,
+          chosenText: chosenRendered ? chosenRendered.text : null,
+          expectedOrig,
+          expectedDisplayKey: expectedRendered ? expectedRendered.displayKey : expectedOrig,
+          expectedText: expectedRendered ? expectedRendered.text : (qObj.options[expectedOrig] || ""),
+          isCorrect: !!chosenOrig && chosenOrig === expectedOrig,
+          note: meta.note || ""
+        };
+      });
+
+      const record = {
+        id: `attempt_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`,
+        createdAt: new Date().toISOString(),
+        modeLabel,
+        total,
+        correct,
+        wrong,
+        unanswered,
+        score10: parseFloat(score10),
+        score10Str: score10,
+        pct,
+        elapsedSeconds: state.elapsedSeconds,
+        timerEnabled: state.timerEnabled,
+        items
+      };
+
+      quizHistory.unshift(record);
+      if (quizHistory.length > MAX_HISTORY_RECORDS) {
+        quizHistory = quizHistory.slice(0, MAX_HISTORY_RECORDS);
+      }
+      state.selectedHistoryId = record.id;
+      saveQuizHistory(quizHistory);
+    }
+
     function openSummaryScreen() {
       stopTimer();
       state.isSubmitted = true;
+      recordCurrentAttemptToHistory();
       els.finishSessionBtn.textContent = "Xem kết quả chấm";
       updateGradedBanner();
       updateNavigatorLegend();
@@ -2971,6 +3214,7 @@
 
       els.quizScreen.classList.add("hidden");
       els.setupScreen.classList.add("hidden");
+      els.historyScreen.classList.add("hidden");
       els.summaryScreen.classList.remove("hidden");
 
       const { correct, wrong, unanswered, score10, pct } = computeScoreBreakdown();
@@ -3043,9 +3287,421 @@
       els.headerTimerBox.classList.remove("flex");
       els.quizScreen.classList.add("hidden");
       els.summaryScreen.classList.add("hidden");
+      els.historyScreen.classList.add("hidden");
       els.setupScreen.classList.remove("hidden");
       updateSavedStatsBadge();
+      updateHistoryCountBadges();
       window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openHistoryScreen() {
+      if (!els.quizScreen.classList.contains("hidden")) {
+        state.previousScreenBeforeHistory = "quiz";
+      } else if (!els.summaryScreen.classList.contains("hidden")) {
+        state.previousScreenBeforeHistory = "summary";
+      } else {
+        state.previousScreenBeforeHistory = "setup";
+      }
+
+      els.setupScreen.classList.add("hidden");
+      els.quizScreen.classList.add("hidden");
+      els.summaryScreen.classList.add("hidden");
+      els.confirmClearHistoryBox.classList.add("hidden");
+      els.historyScreen.classList.remove("hidden");
+
+      if (!state.selectedHistoryId && quizHistory.length > 0) {
+        state.selectedHistoryId = quizHistory[0].id;
+      }
+      state.historyDetailFilter = "all";
+      renderHistoryScreen();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function closeHistoryScreen() {
+      els.historyScreen.classList.add("hidden");
+      if (state.previousScreenBeforeHistory === "quiz" && state.sessionQuestions.length > 0) {
+        els.quizScreen.classList.remove("hidden");
+      } else if (state.previousScreenBeforeHistory === "summary" && state.sessionQuestions.length > 0) {
+        els.summaryScreen.classList.remove("hidden");
+      } else {
+        els.setupScreen.classList.remove("hidden");
+      }
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function retryHistoryAttempt(record, onlyWrong = false) {
+      const targetNums = onlyWrong
+        ? record.items.filter((it) => !it.isCorrect).map((it) => it.num)
+        : record.items.map((it) => it.num);
+
+      if (!targetNums.length) {
+        showToast("Lần làm bài này không có câu sai hoặc chưa làm để luyện lại!", "info");
+        return;
+      }
+
+      const qMap = new Map(ALL_QUESTIONS.map((q) => [q.num, q]));
+      let chosenQuestions = targetNums.map((num) => qMap.get(num)).filter(Boolean);
+      if (state.shuffleQuestions) {
+        chosenQuestions = shuffleArray(chosenQuestions);
+      }
+
+      const displayLetters = ["A", "B", "C", "D"];
+      state.sessionQuestions = chosenQuestions.map((qItem) => {
+        let entries = Object.entries(qItem.options).map(([origKey, text]) => ({
+          origKey,
+          text
+        }));
+        if (state.shuffleOptions) {
+          entries = shuffleArray(entries);
+        }
+        const renderedOptions = entries.map((entry, idx) => ({
+          displayKey: displayLetters[idx] || entry.origKey,
+          origKey: entry.origKey,
+          text: entry.text
+        }));
+        return {
+          ...qItem,
+          renderedOptions
+        };
+      });
+
+      state.isSubmitted = false;
+      state.currentAttemptSaved = false;
+      state.reviewFilter = "all";
+      state.activeViewMode = state.defaultViewMode;
+      state.currentIndex = 0;
+      state.userSelections = {};
+      state.flaggedQuestions = {};
+      state.customMinutes = getRecommendedMinutes(state.sessionQuestions.length);
+      state.elapsedSeconds = 0;
+      state.remainingSeconds = state.customMinutes * 60;
+
+      els.historyScreen.classList.add("hidden");
+      els.setupScreen.classList.add("hidden");
+      els.summaryScreen.classList.add("hidden");
+      els.quizScreen.classList.remove("hidden");
+      els.headerTimerBox.classList.remove("hidden");
+      els.headerTimerBox.classList.add("flex");
+      els.finishSessionBtn.textContent = "Nộp bài & Chấm điểm";
+
+      updateGradedBanner();
+      updateNavigatorLegend();
+      syncViewToggleButtons();
+      renderQuestionsView();
+      renderNavigator();
+      updateSessionStats();
+      startTimerLoop();
+      showToast(
+        onlyWrong
+          ? `Bắt đầu luyện lại ${state.sessionQuestions.length} câu sai / chưa làm.`
+          : `Bắt đầu làm lại bộ đề ${state.sessionQuestions.length} câu.`
+      );
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderHistoryScreen() {
+      updateHistoryCountBadges();
+      const totalAttempts = quizHistory.length;
+      els.histTotalAttempts.textContent = String(totalAttempts);
+
+      if (totalAttempts === 0) {
+        els.histBestScore.textContent = "—";
+        els.histAvgScore.textContent = "—";
+        els.histTotalQuestionsDone.textContent = "0";
+        els.historyAttemptsList.innerHTML = "";
+        els.historyAttemptDetailPane.innerHTML = `
+          <div class="lg:col-span-12 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-8 sm:p-12 text-center space-y-3">
+            <div class="w-12 h-12 rounded-2xl bg-teal-50 dark:bg-teal-950/60 text-teal-700 dark:text-teal-300 mx-auto flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white">
+              Chưa có lịch sử làm bài nào được lưu
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 max-w-md mx-auto">
+              Sau mỗi lần bạn nhấn <strong>“Nộp bài &amp; Chấm điểm”</strong>, hệ thống sẽ tự động lưu lại điểm số, thời gian và chi tiết từng câu hỏi đã làm tại đây.
+            </p>
+            <div class="pt-2">
+              <button
+                type="button"
+                id="emptyHistoryStartBtn"
+                class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-teal-700 hover:bg-teal-800 text-white transition-colors cursor-pointer"
+              >
+                Bắt đầu làm bài ngay
+              </button>
+            </div>
+          </div>
+        `;
+        const emptyBtn = document.getElementById("emptyHistoryStartBtn");
+        if (emptyBtn) {
+          emptyBtn.addEventListener("click", returnToSetup);
+        }
+        return;
+      }
+
+      const scores = quizHistory.map((r) => Number(r.score10) || 0);
+      const best = Math.max(...scores).toFixed(2);
+      const avg = (scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(2);
+      const totalQ = quizHistory.reduce((acc, r) => acc + (r.total || 0), 0);
+
+      els.histBestScore.textContent = `${best} đ`;
+      els.histAvgScore.textContent = `${avg} đ`;
+      els.histTotalQuestionsDone.textContent = `${totalQ} câu`;
+
+      // Ensure selectedHistoryId is valid
+      let activeRecord = quizHistory.find((r) => r.id === state.selectedHistoryId);
+      if (!activeRecord) {
+        activeRecord = quizHistory[0];
+        state.selectedHistoryId = activeRecord.id;
+      }
+
+      // Render Left List of Attempts
+      els.historyAttemptsList.innerHTML = quizHistory
+        .map((rec, index) => {
+          const isSelected = rec.id === activeRecord.id;
+          const attemptNumber = totalAttempts - index;
+          const scoreVal = Number(rec.score10) || 0;
+          const scoreBadgeColor =
+            scoreVal >= 8
+              ? "bg-emerald-600 text-white"
+              : scoreVal >= 5
+                ? "bg-teal-700 text-white"
+                : "bg-rose-600 text-white";
+
+          const cardBorder = isSelected
+            ? "border-2 border-teal-600 bg-teal-50/50 dark:bg-teal-950/35 dark:border-teal-500 shadow-xs"
+            : "border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-teal-500/60";
+
+          return `
+            <div
+              data-attempt-id="${rec.id}"
+              class="history-attempt-card rounded-2xl p-4 transition-all cursor-pointer ${cardBorder}"
+            >
+              <div class="flex items-start justify-between gap-3">
+                <div class="space-y-1 min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="text-xs font-extrabold uppercase tracking-wider text-teal-800 dark:text-teal-300">
+                      Lần #${attemptNumber}
+                    </span>
+                    <span class="text-[11px] text-slate-500 dark:text-slate-400">
+                      ${escapeHTML(formatDateTimeVN(rec.createdAt))}
+                    </span>
+                  </div>
+                  <div class="text-sm font-bold text-slate-900 dark:text-white truncate">
+                    ${escapeHTML(rec.modeLabel || `${rec.total} câu`)}
+                  </div>
+                  <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-xs font-medium text-slate-600 dark:text-slate-300 tabular-nums">
+                    <span class="text-emerald-600 dark:text-emerald-400 font-semibold">✓ ${rec.correct}/${rec.total} đúng</span>
+                    <span>•</span>
+                    <span>${rec.pct}%</span>
+                    <span>•</span>
+                    <span>⏱ ${formatClock(rec.elapsedSeconds || 0)}</span>
+                  </div>
+                </div>
+
+                <div class="flex flex-col items-end gap-2 shrink-0">
+                  <div class="px-3 py-1.5 rounded-xl font-extrabold text-sm tabular-nums ${scoreBadgeColor}">
+                    ${escapeHTML(rec.score10Str || scoreVal.toFixed(2))} đ
+                  </div>
+                  <button
+                    type="button"
+                    data-delete-attempt-id="${rec.id}"
+                    class="delete-attempt-btn text-[11px] font-semibold text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 transition-colors cursor-pointer"
+                    title="Xóa lần làm bài này"
+                  >
+                    Xóa lần này
+                  </button>
+                </div>
+              </div>
+            </div>
+          `;
+        })
+        .join("");
+
+      // Render Right Pane: Detailed Questions & Answers of Selected Attempt
+      const activeIndex = quizHistory.findIndex((r) => r.id === activeRecord.id);
+      const activeAttemptNumber = totalAttempts - activeIndex;
+      const wrongOrBlankCount = activeRecord.items.filter((it) => !it.isCorrect).length;
+
+      const filteredItems = activeRecord.items
+        .map((it, idx) => ({ it, idx }))
+        .filter(({ it }) => {
+          if (state.historyDetailFilter === "correct") return it.isCorrect;
+          if (state.historyDetailFilter === "wrong_or_blank") return !it.isCorrect;
+          return true;
+        });
+
+      const itemsHtml = filteredItems.length
+        ? filteredItems
+            .map(({ it, idx }) => {
+              const verdictBadge = !it.chosenOrig
+                ? '<span class="px-2 py-0.5 rounded-full bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold">Chưa chọn</span>'
+                : it.isCorrect
+                  ? '<span class="px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-200 font-bold">✓ Đúng</span>'
+                  : '<span class="px-2 py-0.5 rounded-full bg-rose-100 dark:bg-rose-900/60 text-rose-800 dark:text-rose-200 font-bold">✕ Sai</span>';
+
+              const chosenDisplay = it.chosenOrig
+                ? `${it.chosenDisplayKey || it.chosenOrig}. ${it.chosenText || ""}`
+                : "Không chọn đáp án";
+              const expectedDisplay = `${it.expectedDisplayKey || it.expectedOrig}. ${it.expectedText || ""}`;
+
+              const chosenColor = !it.chosenOrig
+                ? "text-slate-500 dark:text-slate-400"
+                : it.isCorrect
+                  ? "text-emerald-700 dark:text-emerald-400"
+                  : "text-rose-600 dark:text-rose-400";
+
+              return `
+                <div class="p-4 bg-white dark:bg-slate-900 space-y-2">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-bold text-teal-800 dark:text-teal-300 tabular-nums">
+                      #${idx + 1} • Câu ${it.num}
+                    </span>
+                    <div class="text-[11px]">${verdictBadge}</div>
+                  </div>
+                  <div class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-white leading-relaxed">
+                    ${escapeHTML(it.q)}
+                  </div>
+                  <div class="text-xs ${chosenColor}">
+                    <strong>Bạn chọn:</strong> ${escapeHTML(chosenDisplay)}
+                  </div>
+                  <div class="text-xs text-emerald-700 dark:text-emerald-400">
+                    <strong>Đáp án đúng:</strong> ${escapeHTML(expectedDisplay)}
+                  </div>
+                  ${
+                    it.note && it.note.trim()
+                      ? `<div class="text-xs text-teal-700 dark:text-teal-400"><strong>Ghi chú:</strong> ${escapeHTML(it.note)}</div>`
+                      : ""
+                  }
+                </div>
+              `;
+            })
+            .join("")
+        : `<div class="p-8 text-center text-xs sm:text-sm text-slate-500 dark:text-slate-400 bg-white dark:bg-slate-900">Không có câu hỏi nào thuộc bộ lọc này.</div>`;
+
+      els.historyAttemptDetailPane.innerHTML = `
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs overflow-hidden">
+          <!-- Detail Header -->
+          <div class="p-5 border-b border-slate-100 dark:border-slate-800 space-y-4">
+            <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+              <div>
+                <div class="text-xs font-bold uppercase tracking-wider text-teal-700 dark:text-teal-400">
+                  Chi tiết Lần #${activeAttemptNumber} • ${escapeHTML(formatDateTimeVN(activeRecord.createdAt))}
+                </div>
+                <h3 class="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white mt-0.5">
+                  Điểm số: ${escapeHTML(activeRecord.score10Str)} / 10 (${activeRecord.correct}/${activeRecord.total} câu đúng • ${activeRecord.pct}%)
+                </h3>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-2">
+                ${
+                  wrongOrBlankCount > 0
+                    ? `<button
+                        type="button"
+                        id="retryWrongFromHistoryBtn"
+                        class="px-3 py-2 rounded-xl text-xs font-bold bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/50 dark:hover:bg-amber-900/60 text-amber-800 dark:text-amber-200 border border-amber-200 dark:border-amber-800 transition-colors cursor-pointer"
+                      >
+                        Luyện lại ${wrongOrBlankCount} câu sai
+                      </button>`
+                    : ""
+                }
+                <button
+                  type="button"
+                  id="retryAllFromHistoryBtn"
+                  class="px-3 py-2 rounded-xl text-xs font-bold bg-teal-700 hover:bg-teal-800 dark:bg-teal-600 dark:hover:bg-teal-500 text-white transition-colors cursor-pointer"
+                >
+                  Làm lại đề này
+                </button>
+              </div>
+            </div>
+
+            <!-- Filter Tabs inside Detail Pane -->
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="text-xs font-semibold text-slate-500 dark:text-slate-400 mr-1">Hiển thị:</span>
+              <button
+                type="button"
+                data-hist-filter="all"
+                class="hist-detail-filter-btn px-3 py-1 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                  state.historyDetailFilter === "all"
+                    ? "bg-teal-700 text-white"
+                    : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+                }"
+              >
+                Tất cả (${activeRecord.total})
+              </button>
+              <button
+                type="button"
+                data-hist-filter="wrong_or_blank"
+                class="hist-detail-filter-btn px-3 py-1 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                  state.historyDetailFilter === "wrong_or_blank"
+                    ? "bg-rose-600 text-white"
+                    : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+                }"
+              >
+                Sai / Chưa chọn (${wrongOrBlankCount})
+              </button>
+              <button
+                type="button"
+                data-hist-filter="correct"
+                class="hist-detail-filter-btn px-3 py-1 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
+                  state.historyDetailFilter === "correct"
+                    ? "bg-emerald-600 text-white"
+                    : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200"
+                }"
+              >
+                Đúng (${activeRecord.correct})
+              </button>
+            </div>
+          </div>
+
+          <!-- Items List -->
+          <div class="divide-y divide-slate-200/80 dark:divide-slate-800 max-h-[680px] overflow-y-auto">
+            ${itemsHtml}
+          </div>
+        </div>
+      `;
+
+      // Bind Attempt Selection & Delete Buttons
+      els.historyAttemptsList.querySelectorAll(".history-attempt-card").forEach((card) => {
+        card.addEventListener("click", (e) => {
+          if (e.target.closest(".delete-attempt-btn")) return;
+          state.selectedHistoryId = card.dataset.attemptId;
+          state.historyDetailFilter = "all";
+          renderHistoryScreen();
+        });
+      });
+
+      els.historyAttemptsList.querySelectorAll(".delete-attempt-btn").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const idToDel = btn.dataset.deleteAttemptId;
+          quizHistory = quizHistory.filter((r) => r.id !== idToDel);
+          if (state.selectedHistoryId === idToDel) {
+            state.selectedHistoryId = quizHistory.length ? quizHistory[0].id : null;
+          }
+          saveQuizHistory(quizHistory);
+          renderHistoryScreen();
+          showToast("Đã xóa lần làm bài khỏi lịch sử.");
+        });
+      });
+
+      // Bind Filter Buttons in Detail Pane
+      els.historyAttemptDetailPane.querySelectorAll(".hist-detail-filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.historyDetailFilter = btn.dataset.histFilter;
+          renderHistoryScreen();
+        });
+      });
+
+      const retryAllBtn = document.getElementById("retryAllFromHistoryBtn");
+      if (retryAllBtn) {
+        retryAllBtn.addEventListener("click", () => retryHistoryAttempt(activeRecord, false));
+      }
+      const retryWrongBtn = document.getElementById("retryWrongFromHistoryBtn");
+      if (retryWrongBtn) {
+        retryWrongBtn.addEventListener("click", () => retryHistoryAttempt(activeRecord, true));
+      }
     }
 
     // HTML escaping helpers
@@ -3087,6 +3743,32 @@
       els.brandHomeBtn.addEventListener("click", returnToSetup);
       els.backToSetupBtn.addEventListener("click", returnToSetup);
       els.newSessionFromSummaryBtn.addEventListener("click", returnToSetup);
+
+      els.openHistoryHeaderBtn.addEventListener("click", openHistoryScreen);
+      els.openHistorySetupBtn.addEventListener("click", openHistoryScreen);
+      els.openHistoryFromSummaryBtn.addEventListener("click", openHistoryScreen);
+      els.backFromHistoryBtn.addEventListener("click", closeHistoryScreen);
+
+      els.clearAllHistoryBtn.addEventListener("click", () => {
+        if (!quizHistory.length) {
+          showToast("Danh sách lịch sử hiện đang trống.");
+          return;
+        }
+        els.confirmClearHistoryBox.classList.remove("hidden");
+      });
+
+      els.cancelClearHistoryBtn.addEventListener("click", () => {
+        els.confirmClearHistoryBox.classList.add("hidden");
+      });
+
+      els.confirmClearHistoryActionBtn.addEventListener("click", () => {
+        quizHistory = [];
+        state.selectedHistoryId = null;
+        saveQuizHistory(quizHistory);
+        els.confirmClearHistoryBox.classList.add("hidden");
+        renderHistoryScreen();
+        showToast("Đã xóa toàn bộ lịch sử làm bài.");
+      });
 
       els.resumeReviewBtn.addEventListener("click", () => {
         els.summaryScreen.classList.add("hidden");
@@ -3224,6 +3906,7 @@
     initTheme();
     initFontScale();
     updateSavedStatsBadge();
+    updateHistoryCountBadges();
     syncSetupUI();
     bindEvents();
   </script>
